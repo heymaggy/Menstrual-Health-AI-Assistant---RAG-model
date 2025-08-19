@@ -1,0 +1,247 @@
+{
+  "query": "I'm 25 and have been on Motrin for 3 months. Should I be concerned about my cycle?",
+  "query_type": "specific_medical",
+  "generated_answer": "Here\u2019s a concise factual summary based on the provided data:\n\n**Analysis of MOTRIN:**\n\nThe FAERS database reveals that 10 cases involving MOTRIN have been analyzed. The risk assessment indicates a LOW risk level (20.4% probability) associated with this medication. These cases involve a range of patients, including female patients across different age groups and geographic locations, and have reported various adverse events, including menstrual disturbance.\n\nThis analysis is based on the FAERS database. I'm a RAG model trained on adverse event reports. Please consult your healthcare provider for medical advice.\n\n*This response is informed by analysis of 10 relevant medical cases from our database.*",
+  "retrieved_contexts": [
+    {
+      "document": "Case involving female patient, aged 19, in 18-24 age group, from US, reported in 2020 Patient was taking 6 medications including: METOPROLOL; MOTRIN; PARACETAMOL (and 3 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 871,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "MOTRIN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_motrin",
+      "supporting_drug": "MOTRIN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 76, in 55+ age group, from CA, reported in 2020 Patient was taking 3 medications: MOTRIN; NOVO TRIPTYN; TOLBUTAMIDE. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 992,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "MOTRIN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_motrin",
+      "supporting_drug": "MOTRIN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 35, in 35-44 age group, from US, reported in 2020 Patient was taking 2 medications: MOTRIN; XARELTO. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1340,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "MOTRIN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_motrin",
+      "supporting_drug": "MOTRIN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2021 Patient was taking 4 medications: ALEVE; BENLYSTA; MOTRIN; TYLENOL. Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 2797,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "MOTRIN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_motrin",
+      "supporting_drug": "MOTRIN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 20, in 18-24 age group, from US, reported in 2020 Patient was taking 3 medications: MOTRIN; NEXPLANON; TYLENOL. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 3627,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "MOTRIN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_motrin",
+      "supporting_drug": "MOTRIN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 24, in 18-24 age group, from US, reported in 2020 Patient was taking 2 medications: MOTRIN; PLAN B ONE STEP. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 8750,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "MOTRIN"
+      ],
+      "matched_demographics": [
+        "age_25"
+      ],
+      "keyword_score": 15,
+      "final_score": 15.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 23, in 18-24 age group, from US, reported in 2020 Patient was taking 3 medications: ADDERALL; MOTRIN; PARAGARD T 380A. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 9975,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "MOTRIN"
+      ],
+      "matched_demographics": [
+        "age_25"
+      ],
+      "keyword_score": 15,
+      "final_score": 15.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 21, in 18-24 age group, from US, reported in 2021 Patient was taking 2 medications: MOTRIN; PLAN B ONE STEP. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 12829,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "MOTRIN"
+      ],
+      "matched_demographics": [
+        "age_25"
+      ],
+      "keyword_score": 15,
+      "final_score": 15.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 24, in 18-24 age group, from US, reported in 2024 Patient was taking 5 medications: BIOTIN; DUPIXENT; MOTRIN IB; PREDNISONE; TRIAMCINOLONE ACETONIDE. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 29164,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "MOTRIN"
+      ],
+      "matched_demographics": [
+        "age_25"
+      ],
+      "keyword_score": 15,
+      "final_score": 15.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 29, in 25-34 age group, from US, reported in 2020 Patient was taking 1 medication: MOTRIN INFANTS. Patient did NOT experience menstrual disturbance. Risk level: LOW RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 35851,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "MOTRIN"
+      ],
+      "matched_demographics": [
+        "age_25"
+      ],
+      "keyword_score": 15,
+      "final_score": 15.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    }
+  ],
+  "ml_analysis": {
+    "risk_probability": 0.2037838234237638,
+    "risk_level": "LOW",
+    "prediction": 0,
+    "recommendation": "Low risk detected, but continue tracking menstrual patterns as part of regular health monitoring.",
+    "drug_analysis": {
+      "high_risk_drugs": [
+        "MOTRIN",
+        "MOTRIN",
+        "MOTRIN",
+        "MOTRIN"
+      ],
+      "moderate_risk_drugs": [],
+      "category_counts": {
+        "NonMenstrual_Exclusive": 1,
+        "NonMenstrual_Dominant": 1,
+        "NonMenstrual_Strong": 0,
+        "NonMenstrual_Moderate": 1,
+        "NonMenstrual_Slight": 0,
+        "Neutral_Low": 0,
+        "Neutral_High": 0,
+        "Menstrual_Slight": 0,
+        "Menstrual_Strong": 0,
+        "Menstrual_Dominant": 1
+      }
+    },
+    "patient_info": {
+      "total_drugs": 1,
+      "age": 25,
+      "weight": null,
+      "sex": "F"
+    },
+    "explanation": "Based on analysis of 1 medication(s), predicted low risk (20.4%) of menstrual disturbances.\n\nDrug category analysis:\n\u2022 NonMenstrual Exclusive: 1 drug(s)\n\u2022 NonMenstrual Dominant: 1 drug(s)\n\u2022 NonMenstrual Moderate: 1 drug(s)\n",
+    "model_confidence": 0.7962161765762362,
+    "model_performance": {
+      "f1_score": 0.7439153439153439,
+      "roc_auc": 0.9229350585858254,
+      "accuracy": 0.8748106270553893
+    },
+    "drugs_found": true,
+    "extracted_drugs": [
+      "MOTRIN"
+    ],
+    "extracted_demographics": {
+      "age": 25,
+      "sex": "F"
+    }
+  },
+  "faithfulness_score": 0.6666666666666667,
+  "relevancy_score": 0.9499999999999998,
+  "correctness_score": 0.7272727272727273,
+  "context_precision": 0.9499999999999998,
+  "context_recall": 1.0,
+  "answer_relevancy": 0.6375,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 1.0,
+  "medical_terminology_score": 0.5,
+  "case_retrieval_precision": 1.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.55,
+  "response_time": 3.829737,
+  "retrieval_time": 3.828873,
+  "generation_time": 0.000835,
+  "errors": [],
+  "warnings": []
+}

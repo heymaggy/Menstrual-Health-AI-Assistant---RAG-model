@@ -1,0 +1,203 @@
+{
+  "query": "I'm a 25-year-old working professional taking Lexapro. Is this safe for my menstrual cycle?",
+  "query_type": "specific_medical",
+  "generated_answer": "LEXAPRO is being analyzed for potential risks. The risk assessment indicates a LOW probability of adverse events (28.9% likelihood). This analysis is based on FAERS database data, including eight documented cases involving patients taking LEXAPRO alongside other medications.\n\n*This response is informed by analysis of 8 relevant medical cases from our database.*",
+  "retrieved_contexts": [
+    {
+      "document": "Case involving female patient, aged 47, in 45-54 age group, from US, reported in 2020 Patient was taking 10 medications including: ALBUTEROL; ALPRAZOLAM; LEXAPRO (and 7 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 224,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LEXAPRO"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_lexapro",
+      "supporting_drug": "LEXAPRO",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 38, in 35-44 age group, from US, reported in 2024 Patient was taking 5 medications: LEXAPRO; PEPCID; PERCOCET; PREDNISONE; VEDOLIZUMAB. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 597,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LEXAPRO"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_lexapro",
+      "supporting_drug": "LEXAPRO",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 45, in 45-54 age group, from US, reported in 2021 Patient was taking 4 medications: ALEVE; CLONAZEPAM; LEXAPRO; REBIF. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 941,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LEXAPRO"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_lexapro",
+      "supporting_drug": "LEXAPRO",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from JP, reported in 2020 Patient was taking 6 medications including: ABILIFY; JZOLOFT; LEXAPRO (and 3 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1249,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LEXAPRO"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_lexapro",
+      "supporting_drug": "LEXAPRO",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 31, in 25-34 age group, from US, reported in 2020 Patient was taking 4 medications: IRON UNSPECIFIED; LEXAPRO; NEXPLANON; VITAMINS UNSPECIFIED. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1535,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LEXAPRO"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_lexapro",
+      "supporting_drug": "LEXAPRO",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 7, in <18 age group, from US, reported in 2020 Patient was taking 3 medications: CLONAZEPAM; LEXAPRO; PREMARIN. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1603,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LEXAPRO"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 35, in 35-44 age group, from US, reported in 2020 Patient was taking 5 medications: CELEBREX; GILENYA; LEXAPRO; PROTONIX; SINGULAIR. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1648,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LEXAPRO"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 19, in 18-24 age group, from US, reported in 2020 Patient was taking 4 medications: FOCALIN; LEXAPRO; PLAN B ONE STEP; UNSPECIFIED INHALER. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1939,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LEXAPRO"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    }
+  ],
+  "ml_analysis": {
+    "risk_probability": 0.28948486275843555,
+    "risk_level": "LOW",
+    "prediction": 0,
+    "recommendation": "Low risk detected, but continue tracking menstrual patterns as part of regular health monitoring.",
+    "drug_analysis": {
+      "high_risk_drugs": [
+        "LEXAPRO",
+        "LEXAPRO",
+        "LEXAPRO"
+      ],
+      "moderate_risk_drugs": [],
+      "category_counts": {
+        "NonMenstrual_Exclusive": 1,
+        "NonMenstrual_Dominant": 0,
+        "NonMenstrual_Strong": 0,
+        "NonMenstrual_Moderate": 0,
+        "NonMenstrual_Slight": 1,
+        "Neutral_Low": 0,
+        "Neutral_High": 0,
+        "Menstrual_Slight": 0,
+        "Menstrual_Strong": 0,
+        "Menstrual_Dominant": 1
+      }
+    },
+    "patient_info": {
+      "total_drugs": 1,
+      "age": null,
+      "weight": null,
+      "sex": "F"
+    },
+    "explanation": "Based on analysis of 1 medication(s), predicted low risk (28.9%) of menstrual disturbances.\n\nDrug category analysis:\n\u2022 NonMenstrual Exclusive: 1 drug(s)\n\u2022 NonMenstrual Slight: 1 drug(s)\n\u2022 Menstrual Dominant: 1 drug(s)\n",
+    "model_confidence": 0.7105151372415645,
+    "model_performance": {
+      "f1_score": 0.7439153439153439,
+      "roc_auc": 0.9229350585858254,
+      "accuracy": 0.8748106270553893
+    },
+    "drugs_found": true,
+    "extracted_drugs": [
+      "LEXAPRO"
+    ],
+    "extracted_demographics": {
+      "sex": "F"
+    }
+  },
+  "faithfulness_score": 0.73,
+  "relevancy_score": 0.95,
+  "correctness_score": 0.25,
+  "context_precision": 0.95,
+  "context_recall": 0.94,
+  "answer_relevancy": 0.30000000000000004,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.5,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 1.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.5,
+  "response_time": 2.641202,
+  "retrieval_time": 2.640688,
+  "generation_time": 0.000486,
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,214 @@
+{
+  "query": "I'm experiencing heavy bleeding while taking the pill. Is this normal?",
+  "query_type": "specific_medical",
+  "generated_answer": "Here\u2019s a concise summary of the data:\n\nThe analysis of 10 cases involving \u201cTHE PILL\u201d revealed a LOW risk level (33.6% probability). These cases included medications such as MYORISAN and UNSPECIFIED BIRTH CONTROL PILLS, reported by patients aged 28-34 in the US.  The data originates from the FAERS database.\n\nThis analysis is based on the FAERS database. I'm a RAG model trained on adverse event reports. Please consult your healthcare provider for medical advice.\n\n*This response is informed by analysis of 10 relevant medical cases from our database.*",
+  "retrieved_contexts": [
+    {
+      "document": "Case involving female patient, aged 28, in 25-34 age group, from US, reported in 2020 Patient was taking 2 medications: MYORISAN; UNSPECIFIED BIRTH CONTROL PILLS. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1686,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PILL"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2020 Patient was taking 2 medications: PLAN B ONE STEP; UNSPECIFIED BIRTH CONTROL PILL. Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1942,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PILL"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 31, in 25-34 age group, from US, reported in 2020 Patient was taking 2 medications: PLAN B ONE STEP; UNSPECIFIED BIRTH CONTROL PILL. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1948,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PILL"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 18, in 18-24 age group, from US, reported in 2020 Patient was taking 2 medications: PLAN B ONE STEP; UNSPECIFIED ALLERGY PILL. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 2104,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PILL"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 23, in 18-24 age group, from US, reported in 2020 Patient was taking 2 medications: BIRTH CONTROL PILLS UNSPECIFIED; MYORISAN. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 2862,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PILL"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 25, in 25-34 age group, from US, reported in 2020 Patient was taking 2 medications: MYORISAN; UNSPECIFIED BIRTH CONTROL PILL. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 3287,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PILL"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 17, in <18 age group, from US, reported in 2020 Patient was taking 4 medications: MYORISAN; PROAIR INHALER; PULMICORT TURBUHALER; UNSPECIFIED BIRTH CONTROL PILLS. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 3291,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PILL"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2020 Patient was taking 6 medications including: BUPRENORPHINE TRANSDERMAL SIMILAR TO NDA 21 306; HEROIN; HYDROCODONE BITARTRATE AND ACETAMINOPHEN (and 3 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": "0.4061588",
+      "distance": 59.443565368652344,
+      "index": 8294,
+      "match_type": "semantic",
+      "final_score": "0.4061588",
+      "priority": "medium",
+      "evidence_type": "drug_specific_the",
+      "supporting_drug": "THE",
+      "relevance_score": "0.6061588"
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2020 Patient was taking 13 medications including: ACETAMINOPHEN; BUPRENORPHINE SIMILAR TO NDA 21 306; HYDROCODONE BITARTRATE AND ACETAMINOPHEN (and 10 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": "0.40318555",
+      "distance": 59.741188049316406,
+      "index": 9689,
+      "match_type": "semantic",
+      "final_score": "0.40318555",
+      "priority": "medium",
+      "evidence_type": "drug_specific_the",
+      "supporting_drug": "THE",
+      "relevance_score": "0.60318553"
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2024 Patient was taking 19 medications including: ABILIFY; ACETAMINOPHEN OXYCODONE HYDROCHLORIDE; ACETAMINOPHEN OXYCODONE HYDROCHLORIDE OXYCODONE TEREPHTHALATE (and 16 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": "0.27255958",
+      "distance": 72.81685638427734,
+      "index": 7166,
+      "match_type": "semantic",
+      "final_score": "0.27255958",
+      "priority": "medium",
+      "evidence_type": "drug_specific_the",
+      "supporting_drug": "THE",
+      "relevance_score": "0.47255957"
+    }
+  ],
+  "ml_analysis": {
+    "risk_probability": 0.3357285014793537,
+    "risk_level": "LOW",
+    "prediction": 0,
+    "recommendation": "Low risk detected, but continue tracking menstrual patterns as part of regular health monitoring.",
+    "drug_analysis": {
+      "high_risk_drugs": [],
+      "moderate_risk_drugs": [],
+      "category_counts": {
+        "NonMenstrual_Exclusive": 0,
+        "NonMenstrual_Dominant": 0,
+        "NonMenstrual_Strong": 0,
+        "NonMenstrual_Moderate": 0,
+        "NonMenstrual_Slight": 0,
+        "Neutral_Low": 0,
+        "Neutral_High": 0,
+        "Menstrual_Slight": 0,
+        "Menstrual_Strong": 0,
+        "Menstrual_Dominant": 0
+      }
+    },
+    "patient_info": {
+      "total_drugs": 1,
+      "age": null,
+      "weight": null,
+      "sex": "F"
+    },
+    "explanation": "Based on analysis of 1 medication(s), predicted low risk (33.6%) of menstrual disturbances.\n\n",
+    "model_confidence": 0.6642714985206464,
+    "model_performance": {
+      "f1_score": 0.7439153439153439,
+      "roc_auc": 0.9229350585858254,
+      "accuracy": 0.8748106270553893
+    },
+    "drugs_found": true,
+    "extracted_drugs": [
+      "THE PILL"
+    ],
+    "extracted_demographics": {
+      "sex": "F"
+    }
+  },
+  "faithfulness_score": 0.5243445692883896,
+  "relevancy_score": 0.7731903934478759,
+  "correctness_score": 0.6888888888888889,
+  "context_precision": 0.9500000000000001,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.4525,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.5,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 0.2,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.5,
+  "response_time": 3.723785,
+  "retrieval_time": 3.72226,
+  "generation_time": 0.001474,
+  "errors": [],
+  "warnings": []
+}

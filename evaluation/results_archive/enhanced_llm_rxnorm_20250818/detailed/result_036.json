@@ -1,0 +1,250 @@
+{
+  "query": "I take Celexa and insulin. How do these interact with my cycle?",
+  "query_type": "specific_medical",
+  "generated_answer": "Here\u2019s a concise summary based on the provided data:\n\nThe FAERS database reveals that two medications \u2013 INSULIN and CELEXA \u2013 were analyzed. A risk assessment indicates a LOW probability (10.1% likelihood) of adverse events associated with these medications.  Examples of relevant cases include:\n\n*   A female patient aged 17 from the US in 2021, taking 7 medications including GABAPENTIN, INSULIN REGULAR, Lisinopril, and 4 others.\n*   A female patient aged 83 from the US in 2020, taking 7 medications including GLIPIZIDE, INSULIN, and LEVOTHYROXINE.\n*   A female patient aged 47 from the US in 2020, taking 2 medications: INSULIN and XARELTO.\n\nThis analysis is based on the FAERS database. Please consult your healthcare provider for medical advice.\n\n*This response is informed by analysis of 10 relevant medical cases from our database.*",
+  "retrieved_contexts": [
+    {
+      "document": "Case involving female patient, aged 17, in <18 age group, from US, reported in 2021 Patient was taking 7 medications including: GABAPENTIN; INSULIN REGULAR; LISINOPRIL (and 4 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 286,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "INSULIN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_insulin",
+      "supporting_drug": "INSULIN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 83, in 55+ age group, from US, reported in 2020 Patient was taking 7 medications including: GLIPIZIDE; INSULIN; LEVOTHYROXINE (and 4 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 300,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "INSULIN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_insulin",
+      "supporting_drug": "INSULIN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 47, in 45-54 age group, from US, reported in 2020 Patient was taking 2 medications: INSULIN; XARELTO. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 349,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "INSULIN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_insulin",
+      "supporting_drug": "INSULIN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 27, in 25-34 age group, from GB, reported in 2020 Patient was taking 2 medications: INSULIN; METFORMIN. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1360,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "INSULIN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_insulin",
+      "supporting_drug": "INSULIN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2020 Patient was taking 3 medications: INSULIN; KORLYM; LASIX. Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1670,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "INSULIN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_insulin",
+      "supporting_drug": "INSULIN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 34, in 25-34 age group, from US, reported in 2020 Patient was taking 5 medications: CELEXA; LASIX; LEVOTHYROXINE; SOTALOL; XARELTO. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 91,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "CELEXA"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_celexa",
+      "supporting_drug": "CELEXA",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2023 Patient was taking 7 medications including: ADDERALL; AVIANE 28 DAY; CELEXA (and 4 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 105,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "CELEXA"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_celexa",
+      "supporting_drug": "CELEXA",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 63, in 55+ age group, from CA, reported in 2020 Patient was taking 7 medications including: CELEXA; CLAVULIN; INFLUENZA VACCINE (and 4 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 125,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "CELEXA"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_celexa",
+      "supporting_drug": "CELEXA",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 35, in 35-44 age group, from US, reported in 2020 Patient was taking 3 medications: CELEXA; LEVOTHYROXINE; XARELTO. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 246,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "CELEXA"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_celexa",
+      "supporting_drug": "CELEXA",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 43, in 35-44 age group, from CA, reported in 2020 Patient was taking 4 medications: CELEXA; LEVOTHYROXINE; VEDOLIZUMAB; VITAMIN B12. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 547,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "CELEXA"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_celexa",
+      "supporting_drug": "CELEXA",
+      "relevance_score": 1.15
+    }
+  ],
+  "ml_analysis": {
+    "risk_probability": 0.10070632706501137,
+    "risk_level": "LOW",
+    "prediction": 0,
+    "recommendation": "Low risk detected, but continue tracking menstrual patterns as part of regular health monitoring.",
+    "drug_analysis": {
+      "high_risk_drugs": [
+        "INSULIN",
+        "CELEXA",
+        "INSULIN",
+        "INSULIN",
+        "CELEXA",
+        "CELEXA",
+        "CELEXA",
+        "CELEXA",
+        "INSULIN",
+        "CELEXA"
+      ],
+      "moderate_risk_drugs": [
+        "INSULIN"
+      ],
+      "category_counts": {
+        "NonMenstrual_Exclusive": 2,
+        "NonMenstrual_Dominant": 1,
+        "NonMenstrual_Strong": 2,
+        "NonMenstrual_Moderate": 1,
+        "NonMenstrual_Slight": 1,
+        "Neutral_Low": 1,
+        "Neutral_High": 0,
+        "Menstrual_Slight": 1,
+        "Menstrual_Strong": 0,
+        "Menstrual_Dominant": 2
+      }
+    },
+    "patient_info": {
+      "total_drugs": 2,
+      "age": null,
+      "weight": null,
+      "sex": "F"
+    },
+    "explanation": "Based on analysis of 2 medication(s), predicted low risk (10.1%) of menstrual disturbances.\n\nDrug category analysis:\n\u2022 NonMenstrual Exclusive: 2 drug(s)\n\u2022 NonMenstrual Strong: 2 drug(s)\n\u2022 Menstrual Dominant: 2 drug(s)\n",
+    "model_confidence": 0.8992936729349886,
+    "model_performance": {
+      "f1_score": 0.7439153439153439,
+      "roc_auc": 0.9229350585858254,
+      "accuracy": 0.8748106270553893
+    },
+    "drugs_found": true,
+    "extracted_drugs": [
+      "INSULIN",
+      "CELEXA"
+    ],
+    "extracted_demographics": {
+      "sex": "F"
+    }
+  },
+  "faithfulness_score": 0.642570281124498,
+  "relevancy_score": 0.9499999999999998,
+  "correctness_score": 0.30434782608695654,
+  "context_precision": 0.9499999999999998,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.3642857142857143,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.5,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 1.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.5,
+  "response_time": 6.973914,
+  "retrieval_time": 6.972315,
+  "generation_time": 0.001569,
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,283 @@
+{
+  "metadata": {
+    "total_queries": 8,
+    "generation_timestamp": "2025-08-18T09:35:38.791484",
+    "query_type_distribution": {
+      "general_knowledge": 2,
+      "specific_medical": 6
+    },
+    "category_distribution": {
+      "personal_assessment": 3,
+      "medical_education": 2,
+      "drug_safety": 2,
+      "drug_interaction": 1
+    },
+    "difficulty_distribution": {
+      "medium": 5,
+      "easy": 2,
+      "hard": 1
+    }
+  },
+  "queries": [
+    {
+      "query": "Tell me about endometriosis",
+      "query_type": "general_knowledge",
+      "category": "medical_education",
+      "expected_drugs": [],
+      "expected_demographics": {},
+      "expected_risk_level": "N/A",
+      "expected_risk_range": [
+        0.0,
+        0.0
+      ],
+      "reference_answer": "Endometriosis is a medical condition characterized by painful periods, heavy bleeding, pelvic pain. Please consult a healthcare provider for proper diagnosis and treatment.",
+      "key_medical_terms": [
+        "endometriosis",
+        "Endometriosis",
+        "painful periods",
+        "heavy bleeding",
+        "pelvic pain"
+      ],
+      "should_retrieve_evidence": false,
+      "minimum_context_relevance": 0.0,
+      "expected_disclaimer": true,
+      "difficulty_level": "easy",
+      "medical_complexity": "advanced",
+      "tags": [
+        "general_knowledge",
+        "education",
+        "endometriosis"
+      ]
+    },
+    {
+      "query": "Tell me about dysmenorrhea",
+      "query_type": "general_knowledge",
+      "category": "medical_education",
+      "expected_drugs": [],
+      "expected_demographics": {},
+      "expected_risk_level": "N/A",
+      "expected_risk_range": [
+        0.0,
+        0.0
+      ],
+      "reference_answer": "Dysmenorrhea is a medical condition characterized by painful periods, cramping, discomfort. Please consult a healthcare provider for proper diagnosis and treatment.",
+      "key_medical_terms": [
+        "dysmenorrhea",
+        "Dysmenorrhea",
+        "painful periods",
+        "cramping",
+        "discomfort"
+      ],
+      "should_retrieve_evidence": false,
+      "minimum_context_relevance": 0.0,
+      "expected_disclaimer": true,
+      "difficulty_level": "easy",
+      "medical_complexity": "basic",
+      "tags": [
+        "general_knowledge",
+        "education",
+        "dysmenorrhea"
+      ]
+    },
+    {
+      "query": "I am 38 years old and taking insulin, will this affect my period?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "INSULIN"
+      ],
+      "expected_demographics": {
+        "age": 38,
+        "sex": "F"
+      },
+      "expected_risk_level": "LOW",
+      "expected_risk_range": [
+        0.2,
+        0.4
+      ],
+      "reference_answer": "For a 38-year-old taking insulin, the menstrual risk level is typically LOW. Possible effects include weight-related cycle changes. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "insulin",
+        "weight-related cycle changes"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "diabetes_medications"
+      ]
+    },
+    {
+      "query": "sertraline, Armour thyroid and acetaminophen for a 18 year old female. Is that risky for menstrual health?",
+      "query_type": "specific_medical",
+      "category": "drug_interaction",
+      "expected_drugs": [
+        "SERTRALINE",
+        "ARMOUR THYROID",
+        "ACETAMINOPHEN"
+      ],
+      "expected_demographics": {
+        "age": 18,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.42,
+        0.6
+      ],
+      "reference_answer": "Taking sertraline, Armour thyroid, acetaminophen together presents a MODERATE risk for menstrual effects. The combination may increase the likelihood of cycle changes. Consult your healthcare provider.",
+      "key_medical_terms": [
+        "sertraline",
+        "Armour thyroid",
+        "acetaminophen",
+        "cycle irregularity",
+        "delayed periods",
+        "cycle changes",
+        "flow changes",
+        "minimal menstrual effects"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.8,
+      "expected_disclaimer": true,
+      "difficulty_level": "hard",
+      "medical_complexity": "advanced",
+      "tags": [
+        "multi_drug",
+        "interaction",
+        "complex",
+        "antidepressants",
+        "thyroid_medications",
+        "pain_medications"
+      ]
+    },
+    {
+      "query": "Are there menstrual side effects from paroxetine?",
+      "query_type": "specific_medical",
+      "category": "drug_safety",
+      "expected_drugs": [
+        "PAROXETINE"
+      ],
+      "expected_demographics": {},
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "paroxetine may affect menstrual cycles. Common effects include cycle irregularity, delayed periods. Consult your healthcare provider for personalized advice.",
+      "key_medical_terms": [
+        "paroxetine",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.6,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "drug_safety",
+        "specific_medical",
+        "antidepressants"
+      ]
+    },
+    {
+      "query": "I'm a 32-year-old athlete taking sertraline. Is this safe for my menstrual cycle?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "SERTRALINE"
+      ],
+      "expected_demographics": {
+        "age": 32,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "For a 32-year-old taking sertraline, the menstrual risk level is typically MODERATE. Possible effects include cycle irregularity, delayed periods. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "sertraline",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "antidepressants"
+      ]
+    },
+    {
+      "query": "I'm 25 and have been on Motrin for 3 months. Should I be concerned about my cycle?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "MOTRIN"
+      ],
+      "expected_demographics": {
+        "age": 25,
+        "sex": "F"
+      },
+      "expected_risk_level": "LOW",
+      "expected_risk_range": [
+        0.1,
+        0.3
+      ],
+      "reference_answer": "For a 25-year-old taking Motrin, the menstrual risk level is typically LOW. Possible effects include minimal menstrual effects. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "Motrin",
+        "minimal menstrual effects"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "pain_medications"
+      ]
+    },
+    {
+      "query": "Are there menstrual side effects from fluoxetine?",
+      "query_type": "specific_medical",
+      "category": "drug_safety",
+      "expected_drugs": [
+        "FLUOXETINE"
+      ],
+      "expected_demographics": {},
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "fluoxetine may affect menstrual cycles. Common effects include cycle irregularity, delayed periods. Consult your healthcare provider for personalized advice.",
+      "key_medical_terms": [
+        "fluoxetine",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.6,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "drug_safety",
+        "specific_medical",
+        "antidepressants"
+      ]
+    }
+  ]
+}

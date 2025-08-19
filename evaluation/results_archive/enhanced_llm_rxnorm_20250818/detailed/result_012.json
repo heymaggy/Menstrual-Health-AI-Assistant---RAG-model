@@ -1,0 +1,40 @@
+{
+  "query": "I'm a athlete taking the pill. Will this impact my menstrual cycle?",
+  "query_type": "general_knowledge",
+  "generated_answer": "Okay, here\u2019s a concise explanation about how the pill can impact your menstrual cycle:\n\n**The pill can subtly influence your cycle, but it\u2019s rarely a dramatic change.** The pill\u2019s main effect is to regulate hormones, which in turn affects your cycle. It can cause your cycle to be slightly longer or shorter than usual, or even lead to irregular periods.  The exact impact varies from person to person. Some women experience very minor changes, while others might see noticeable shifts.\n\n**It\u2019s important to note that the pill doesn\u2019t *completely* stop your period.** It simply alters the timing and intensity of your bleeding.\n\n**Please consult a healthcare provider for personalized medical advice.** \n\nDo you have any other questions about this topic?",
+  "retrieved_contexts": [],
+  "ml_analysis": {
+    "risk_probability": 0.0,
+    "risk_level": "UNKNOWN",
+    "prediction": 0,
+    "recommendation": "No medications detected in query. Please specify medications for risk assessment.",
+    "drug_analysis": {
+      "high_risk_drugs": [],
+      "moderate_risk_drugs": [],
+      "category_counts": {}
+    },
+    "patient_info": {
+      "total_drugs": 0
+    },
+    "explanation": "Unable to assess risk - no medications identified in your question.",
+    "model_confidence": 0.0,
+    "drugs_found": false
+  },
+  "faithfulness_score": 0.0,
+  "relevancy_score": 0.0,
+  "correctness_score": 0.712,
+  "context_precision": 0.0,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.7125,
+  "drug_extraction_accuracy": 0.0,
+  "risk_assessment_validity": 0.0,
+  "medical_terminology_score": 0.5,
+  "case_retrieval_precision": 0.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.0,
+  "response_time": 1.625892,
+  "retrieval_time": 1.625502,
+  "generation_time": 0.000358,
+  "errors": [],
+  "warnings": []
+}

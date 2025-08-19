@@ -1,0 +1,40 @@
+{
+  "query": "Is levothyroxine safe for menstrual health?",
+  "query_type": "general_knowledge",
+  "generated_answer": "Okay, here\u2019s a concise explanation of whether levothyroxine is safe for menstrual health, suitable for a general audience:\n\n**Levothyroxine is generally safe for many people experiencing menstrual health symptoms, but it\u2019s important to understand how it works.**\n\nLevothyroxine is a thyroid hormone medication used to treat hypothyroidism (an underactive thyroid).  It\u2019s often prescribed to people who experience symptoms like fatigue, weight gain, and depression, which can sometimes be linked to thyroid issues.\n\n**However, research is still ongoing, and there\u2019s some conflicting information.** Some studies suggest that levothyroxine *might* exacerbate menstrual symptoms in some individuals, particularly those with pre-existing thyroid issues or who have a history of thyroid problems.  It\u2019s possible that the medication can affect the hormone balance in the body, which could influence the menstrual cycle.\n\n**It's crucial to discuss this with your doctor.** They can assess your specific situation, review your medical history, and determine if levothyroxine is appropriate and safe for you.\n\n**Please consult a healthcare provider for personalized medical advice.**\n\n---\n\n**Disclaimer:** *I am an AI Chatbot and not a medical professional. This information is for general knowledge and informational purposes only, and does not constitute medical advice. It is essential to consult with a qualified healthcare professional for any health concerns or before making any decisions related to your health or treatment.*\n\nWould you like me to elaborate on any specific aspect of this response, such as the potential mechanisms involved, or different perspectives on the topic?",
+  "retrieved_contexts": [],
+  "ml_analysis": {
+    "risk_probability": 0.0,
+    "risk_level": "UNKNOWN",
+    "prediction": 0,
+    "recommendation": "No medications detected in query. Please specify medications for risk assessment.",
+    "drug_analysis": {
+      "high_risk_drugs": [],
+      "moderate_risk_drugs": [],
+      "category_counts": {}
+    },
+    "patient_info": {
+      "total_drugs": 0
+    },
+    "explanation": "Unable to assess risk - no medications identified in your question.",
+    "model_confidence": 0.0,
+    "drugs_found": false
+  },
+  "faithfulness_score": 0.0,
+  "relevancy_score": 0.0,
+  "correctness_score": 0.7052631578947368,
+  "context_precision": 0.0,
+  "context_recall": 0.0,
+  "answer_relevancy": 1.0,
+  "drug_extraction_accuracy": 0.0,
+  "risk_assessment_validity": 0.0,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 0.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.0,
+  "response_time": 2.875458,
+  "retrieval_time": 2.87463,
+  "generation_time": 0.000788,
+  "errors": [],
+  "warnings": []
+}

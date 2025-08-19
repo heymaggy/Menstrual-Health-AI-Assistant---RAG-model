@@ -1,0 +1,259 @@
+{
+  "query": "Aleve, Nexplanon and levothyroxine for a 25 year old female. Is that risky for menstrual health?",
+  "query_type": "specific_medical",
+  "generated_answer": "Here\u2019s a concise factual summary based on the provided data:\n\nThe analysis focused on medications including ALEVE, NEXPLANON, and LEVOTHYROXINE. A risk assessment revealed a LOW probability of adverse events associated with these medications (33.3% likelihood).  Examples of relevant cases include a female patient in the US aged 2023, taking 16 medications including ALEVE, ALLEGRA ALLERGY, and 13 others.  Another case involved a female patient aged 51 in 2020, taking 2 medications \u2013 ALEVE and XARELTO \u2013 and experiencing menstrual disturbance.  Finally, a case involving a female patient aged 89 in 2020, taking 14 medications, included ALEVE, ALLEGRA, and CEFTIN.\n\nThis analysis is based on the FAERS database. I'm a RAG model trained on adverse event reports. Please consult your healthcare provider for medical advice.\n\n*This response is informed by analysis of 10 relevant medical cases from our database.*",
+  "retrieved_contexts": [
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2023 Patient was taking 16 medications including: ALBUTEROL SULFATE; ALEVE; ALLEGRA ALLERGY (and 13 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 188,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ALEVE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_aleve",
+      "supporting_drug": "ALEVE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 51, in 45-54 age group, from US, reported in 2020 Patient was taking 2 medications: ALEVE; XARELTO. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 291,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ALEVE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_aleve",
+      "supporting_drug": "ALEVE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 89, in 55+ age group, from US, reported in 2020 Patient was taking 14 medications including: ALEVE; ALLEGRA; CEFTIN (and 11 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 368,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ALEVE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_aleve",
+      "supporting_drug": "ALEVE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 32, in 25-34 age group, from US, reported in 2021 Patient was taking 9 medications including: ALEVE; BENTYL; IRON (and 6 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 506,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ALEVE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_aleve",
+      "supporting_drug": "ALEVE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 15, in <18 age group, from GB, reported in 2023 Patient was taking 4 medications: ABILIFY; CETIRIZINE; LAMICTAL; NEXPLANON. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 28,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "NEXPLANON"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_nexplanon",
+      "supporting_drug": "NEXPLANON",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from FR, reported in 2020 Patient was taking 1 medication: NEXPLANON. Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 78,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "NEXPLANON"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_nexplanon",
+      "supporting_drug": "NEXPLANON",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 25, in 25-34 age group, from US, reported in 2020 Patient was taking 1 medication: NEXPLANON. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 277,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "NEXPLANON"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_nexplanon",
+      "supporting_drug": "NEXPLANON",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 30, in 25-34 age group, from GB, reported in 2020 Patient was taking 2 medications: LEVOTHYROXINE SODIUM; NEXPLANON. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1541,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LEVOTHYROXINE",
+        "NEXPLANON"
+      ],
+      "matched_demographics": [
+        "age_25"
+      ],
+      "keyword_score": 25,
+      "final_score": 25.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 27, in 25-34 age group, from US, reported in 2021 Patient was taking 4 medications: CRESTOR; LEVOTHYROXINE; NEXPLANON; TRESIBA. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 12384,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LEVOTHYROXINE",
+        "NEXPLANON"
+      ],
+      "matched_demographics": [
+        "age_25"
+      ],
+      "keyword_score": 25,
+      "final_score": 25.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 25, in 25-34 age group, from US, reported in 2022 Patient was taking 3 medications: LEVOTHYROXINE; NEXPLANON; SINGULAIR. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 18910,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LEVOTHYROXINE",
+        "NEXPLANON"
+      ],
+      "matched_demographics": [
+        "age_25"
+      ],
+      "keyword_score": 25,
+      "final_score": 25.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    }
+  ],
+  "ml_analysis": {
+    "risk_probability": 0.3330214458080607,
+    "risk_level": "LOW",
+    "prediction": 0,
+    "recommendation": "Low risk detected, but continue tracking menstrual patterns as part of regular health monitoring.",
+    "drug_analysis": {
+      "high_risk_drugs": [
+        "ALEVE",
+        "NEXPLANON",
+        "LEVOTHYROXINE",
+        "LEVOTHYROXINE",
+        "LEVOTHYROXINE",
+        "ALEVE",
+        "LEVOTHYROXINE",
+        "LEVOTHYROXINE",
+        "NEXPLANON",
+        "LEVOTHYROXINE"
+      ],
+      "moderate_risk_drugs": [
+        "ALEVE",
+        "LEVOTHYROXINE"
+      ],
+      "category_counts": {
+        "NonMenstrual_Exclusive": 3,
+        "NonMenstrual_Dominant": 1,
+        "NonMenstrual_Strong": 1,
+        "NonMenstrual_Moderate": 2,
+        "NonMenstrual_Slight": 0,
+        "Neutral_Low": 2,
+        "Neutral_High": 0,
+        "Menstrual_Slight": 1,
+        "Menstrual_Strong": 0,
+        "Menstrual_Dominant": 2
+      }
+    },
+    "patient_info": {
+      "total_drugs": 3,
+      "age": 25,
+      "weight": null,
+      "sex": "F"
+    },
+    "explanation": "Based on analysis of 3 medication(s), predicted low risk (33.3%) of menstrual disturbances.\n\nDrug category analysis:\n\u2022 NonMenstrual Exclusive: 3 drug(s)\n\u2022 NonMenstrual Moderate: 2 drug(s)\n\u2022 Neutral Low: 2 drug(s)\n",
+    "model_confidence": 0.6669785541919393,
+    "model_performance": {
+      "f1_score": 0.7439153439153439,
+      "roc_auc": 0.9229350585858254,
+      "accuracy": 0.8748106270553893
+    },
+    "drugs_found": true,
+    "extracted_drugs": [
+      "ALEVE",
+      "NEXPLANON",
+      "LEVOTHYROXINE"
+    ],
+    "extracted_demographics": {
+      "age": 25,
+      "sex": "F"
+    }
+  },
+  "faithfulness_score": 0.7899999999999999,
+  "relevancy_score": 0.9499999999999998,
+  "correctness_score": 0.7333333333333334,
+  "context_precision": 0.9499999999999998,
+  "context_recall": 1.0,
+  "answer_relevancy": 0.6,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.0,
+  "medical_terminology_score": 0.5,
+  "case_retrieval_precision": 1.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.75,
+  "response_time": 6.222698,
+  "retrieval_time": 6.221906,
+  "generation_time": 0.000751,
+  "errors": [],
+  "warnings": []
+}

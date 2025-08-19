@@ -1,0 +1,40 @@
+{
+  "query": "I'm 32 and have been on Advil for 3 months. Should I be concerned about my cycle?",
+  "query_type": "general_knowledge",
+  "generated_answer": "Okay, let\u2019s break this down. Taking Advil for three months could potentially affect your menstrual cycle, but it\u2019s not necessarily a guaranteed outcome. Here\u2019s what\u2019s happening:\n\n**What\u2019s happening:** Advil (ibuprofen) is an anti-inflammatory medication. When you take it regularly, it can sometimes disrupt the balance of hormones in your body, which can influence your menstrual cycle. It\u2019s a bit like a temporary shift in your hormones.\n\n**Why it might be a concern:** While it\u2019s usually not a major issue, prolonged use of NSAIDs like Advil can occasionally lead to changes in your cycle, potentially causing lighter or more irregular periods. \n\n**Important points:** The impact varies from person to person. Some people experience no noticeable changes, while others might notice subtle shifts in their cycle.\n\n**What you can do:** It's generally best to give your cycle a little space between taking Advil.  Don\u2019t stop taking it abruptly without talking to your doctor.\n\n**Please consult a healthcare provider for personalized medical advice.**\n\n---\n\n**Disclaimer:** *I am an AI Chatbot and not a medical professional. This information is for general knowledge and informational purposes only, and does not constitute medical advice. It is essential to consult with a qualified healthcare professional for any health concerns or before making any decisions related to your health or treatment.* \n\nDo you want me to elaborate on any specific aspect of this, like potential symptoms or what to do if you notice changes?",
+  "retrieved_contexts": [],
+  "ml_analysis": {
+    "risk_probability": 0.0,
+    "risk_level": "UNKNOWN",
+    "prediction": 0,
+    "recommendation": "No medications detected in query. Please specify medications for risk assessment.",
+    "drug_analysis": {
+      "high_risk_drugs": [],
+      "moderate_risk_drugs": [],
+      "category_counts": {}
+    },
+    "patient_info": {
+      "total_drugs": 0
+    },
+    "explanation": "Unable to assess risk - no medications identified in your question.",
+    "model_confidence": 0.0,
+    "drugs_found": false
+  },
+  "faithfulness_score": 0.0,
+  "relevancy_score": 0.0,
+  "correctness_score": 0.7454545454545456,
+  "context_precision": 0.0,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.6375,
+  "drug_extraction_accuracy": 0.0,
+  "risk_assessment_validity": 0.0,
+  "medical_terminology_score": 0.5,
+  "case_retrieval_precision": 0.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.0,
+  "response_time": 3.02939,
+  "retrieval_time": 3.02846,
+  "generation_time": 0.000889,
+  "errors": [],
+  "warnings": []
+}

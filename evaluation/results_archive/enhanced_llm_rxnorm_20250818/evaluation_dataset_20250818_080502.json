@@ -1,0 +1,283 @@
+{
+  "metadata": {
+    "total_queries": 8,
+    "generation_timestamp": "2025-08-18T08:05:02.816291",
+    "query_type_distribution": {
+      "general_knowledge": 2,
+      "specific_medical": 6
+    },
+    "category_distribution": {
+      "drug_interaction": 1,
+      "medical_education": 2,
+      "drug_safety": 2,
+      "personal_assessment": 3
+    },
+    "difficulty_distribution": {
+      "easy": 2,
+      "medium": 5,
+      "hard": 1
+    }
+  },
+  "queries": [
+    {
+      "query": "As a 25-year-old taking Glucophage, what menstrual changes should I expect?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "GLUCOPHAGE"
+      ],
+      "expected_demographics": {
+        "age": 25,
+        "sex": "F"
+      },
+      "expected_risk_level": "LOW",
+      "expected_risk_range": [
+        0.2,
+        0.4
+      ],
+      "reference_answer": "For a 25-year-old taking Glucophage, the menstrual risk level is typically LOW. Possible effects include weight-related cycle changes. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "Glucophage",
+        "weight-related cycle changes"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "diabetes_medications"
+      ]
+    },
+    {
+      "query": "What is a normal menstrual cycle?",
+      "query_type": "general_knowledge",
+      "category": "medical_education",
+      "expected_drugs": [],
+      "expected_demographics": {},
+      "expected_risk_level": "N/A",
+      "expected_risk_range": [
+        0.0,
+        0.0
+      ],
+      "reference_answer": "Dysmenorrhea is a medical condition characterized by painful periods, cramping, discomfort. Please consult a healthcare provider for proper diagnosis and treatment.",
+      "key_medical_terms": [
+        "dysmenorrhea",
+        "Dysmenorrhea",
+        "painful periods",
+        "cramping",
+        "discomfort"
+      ],
+      "should_retrieve_evidence": false,
+      "minimum_context_relevance": 0.0,
+      "expected_disclaimer": true,
+      "difficulty_level": "easy",
+      "medical_complexity": "basic",
+      "tags": [
+        "general_knowledge",
+        "education",
+        "dysmenorrhea"
+      ]
+    },
+    {
+      "query": "Are there menstrual side effects from naproxen?",
+      "query_type": "specific_medical",
+      "category": "drug_safety",
+      "expected_drugs": [
+        "NAPROXEN"
+      ],
+      "expected_demographics": {},
+      "expected_risk_level": "LOW",
+      "expected_risk_range": [
+        0.1,
+        0.3
+      ],
+      "reference_answer": "naproxen typically does not significantly affect menstrual cycles. Common effects include minimal menstrual effects. Consult your healthcare provider for personalized advice.",
+      "key_medical_terms": [
+        "naproxen",
+        "minimal menstrual effects"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.6,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "drug_safety",
+        "specific_medical",
+        "pain_medications"
+      ]
+    },
+    {
+      "query": "How does the menstrual cycle work?",
+      "query_type": "general_knowledge",
+      "category": "medical_education",
+      "expected_drugs": [],
+      "expected_demographics": {},
+      "expected_risk_level": "N/A",
+      "expected_risk_range": [
+        0.0,
+        0.0
+      ],
+      "reference_answer": "Amenorrhea is a medical condition characterized by absent periods, no menstruation. Please consult a healthcare provider for proper diagnosis and treatment.",
+      "key_medical_terms": [
+        "amenorrhea",
+        "Amenorrhea",
+        "absent periods",
+        "no menstruation"
+      ],
+      "should_retrieve_evidence": false,
+      "minimum_context_relevance": 0.0,
+      "expected_disclaimer": true,
+      "difficulty_level": "easy",
+      "medical_complexity": "basic",
+      "tags": [
+        "general_knowledge",
+        "education",
+        "amenorrhea"
+      ]
+    },
+    {
+      "query": "I'm 22 and have been on Celexa for 3 months. Should I be concerned about my cycle?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "CELEXA"
+      ],
+      "expected_demographics": {
+        "age": 22,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "For a 22-year-old taking Celexa, the menstrual risk level is typically MODERATE. Possible effects include cycle irregularity, delayed periods. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "Celexa",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "antidepressants"
+      ]
+    },
+    {
+      "query": "I'm a athlete taking Zoloft. Will this impact my menstrual cycle?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "ZOLOFT"
+      ],
+      "expected_demographics": {
+        "age": 22,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "For a 22-year-old taking Zoloft, the menstrual risk level is typically MODERATE. Possible effects include cycle irregularity, delayed periods. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "Zoloft",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "antidepressants"
+      ]
+    },
+    {
+      "query": "Does insulin cause menstrual irregularities?",
+      "query_type": "specific_medical",
+      "category": "drug_safety",
+      "expected_drugs": [
+        "INSULIN"
+      ],
+      "expected_demographics": {},
+      "expected_risk_level": "LOW",
+      "expected_risk_range": [
+        0.2,
+        0.4
+      ],
+      "reference_answer": "insulin typically does not significantly affect menstrual cycles. Common effects include weight-related cycle changes. Consult your healthcare provider for personalized advice.",
+      "key_medical_terms": [
+        "insulin",
+        "weight-related cycle changes"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.6,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "drug_safety",
+        "specific_medical",
+        "diabetes_medications"
+      ]
+    },
+    {
+      "query": "Lexapro, Armour thyroid and birth control for a 32 year old female. Is that risky for menstrual health?",
+      "query_type": "specific_medical",
+      "category": "drug_interaction",
+      "expected_drugs": [
+        "LEXAPRO",
+        "ARMOUR THYROID",
+        "BIRTH CONTROL"
+      ],
+      "expected_demographics": {
+        "age": 32,
+        "sex": "F"
+      },
+      "expected_risk_level": "HIGH",
+      "expected_risk_range": [
+        0.48999999999999994,
+        0.7
+      ],
+      "reference_answer": "Taking Lexapro, Armour thyroid, birth control together presents a HIGH risk for menstrual effects. The combination may increase the likelihood of cycle changes. Consult your healthcare provider.",
+      "key_medical_terms": [
+        "Lexapro",
+        "Armour thyroid",
+        "birth control",
+        "cycle irregularity",
+        "delayed periods",
+        "cycle changes",
+        "flow changes",
+        "irregular bleeding",
+        "spotting",
+        "missed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.8,
+      "expected_disclaimer": true,
+      "difficulty_level": "hard",
+      "medical_complexity": "advanced",
+      "tags": [
+        "multi_drug",
+        "interaction",
+        "complex",
+        "antidepressants",
+        "thyroid_medications",
+        "hormonal_contraceptives"
+      ]
+    }
+  ]
+}

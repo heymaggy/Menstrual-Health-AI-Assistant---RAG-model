@@ -1,0 +1,40 @@
+{
+  "query": "How is amenorrhea diagnosed?",
+  "query_type": "general_knowledge",
+  "generated_answer": "Okay, here\u2019s a concise explanation of how amenorrhea is diagnosed, suitable for a general audience:\n\nAmenorrhea is diagnosed when a woman\u2019s periods are absent or significantly disrupted \u2013 meaning her body isn\u2019t producing enough menstrual blood. There are several ways doctors can determine if amenorrhea is happening:\n\n* **Physical Exam:** Doctors will check for signs of hormonal imbalance, like a lack of breast development or a normal uterus.\n* **Blood Tests:** These tests look for hormone levels, particularly estrogen and progesterone, which are crucial for menstruation.\n* **Hysterosalpingogram (HSG):** This imaging test checks for problems with the uterus and fallopian tubes, which can sometimes be linked to amenorrhea.\n* **Pelvic Ultrasound:** This imaging can show the size and structure of the uterus and ovaries.\n* **Review of Medical History:** Doctors will ask about any potential causes, like stress, trauma, eating disorders, or medical conditions that might be affecting hormone production.\n\nEssentially, amenorrhea is diagnosed when there\u2019s a noticeable absence or significant disruption of the menstrual cycle.  **Please consult a healthcare provider for personalized medical advice.**\n\n---\n\nDo you want me to elaborate on any specific aspect of this, like potential causes or diagnostic tests?",
+  "retrieved_contexts": [],
+  "ml_analysis": {
+    "risk_probability": 0.0,
+    "risk_level": "UNKNOWN",
+    "prediction": 0,
+    "recommendation": "No medications detected in query. Please specify medications for risk assessment.",
+    "drug_analysis": {
+      "high_risk_drugs": [],
+      "moderate_risk_drugs": [],
+      "category_counts": {}
+    },
+    "patient_info": {
+      "total_drugs": 0
+    },
+    "explanation": "Unable to assess risk - no medications identified in your question.",
+    "model_confidence": 0.0,
+    "drugs_found": false
+  },
+  "faithfulness_score": 0.0,
+  "relevancy_score": 0.0,
+  "correctness_score": 0.38981818181818184,
+  "context_precision": 0.0,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.89,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.0,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 0.2,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.0,
+  "response_time": 2.422759,
+  "retrieval_time": 2.421793,
+  "generation_time": 0.000927,
+  "errors": [],
+  "warnings": []
+}

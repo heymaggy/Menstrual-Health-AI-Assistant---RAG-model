@@ -1,0 +1,40 @@
+{
+  "query": "I am 38 years old and taking insulin, will this affect my period?",
+  "query_type": "general_knowledge",
+  "generated_answer": "Okay, here\u2019s a concise explanation of how insulin can affect your period, suitable for someone in your situation:\n\n**Your insulin treatment could potentially impact your period, but it\u2019s not a guaranteed effect.** Insulin helps your body regulate blood sugar levels. When you take insulin, your body needs to adjust its levels to keep you stable. This can sometimes lead to subtle changes in your hormonal balance, which *could* influence your cycle.\n\n**However, it\u2019s important to note that the impact is usually quite mild and varies from person to person.** Some people experience changes like lighter or more irregular bleeding, while others don\u2019t notice anything at all. It\u2019s difficult to predict exactly how your body will react.\n\n**Ultimately, the best way to know for sure is to talk to your doctor.** They can monitor your hormone levels and menstrual cycle and assess if any adjustments to your insulin or medication are needed. \n\n**Please consult a healthcare provider for personalized medical advice.** \n\n---\n\n**Disclaimer:** *I am an AI Chatbot and not a medical professional. This information is for general knowledge and informational purposes only, and does not constitute medical advice. It is essential to consult with a qualified healthcare professional for any health concerns or before making any decisions related to your health or treatment.* \n\nWould you like me to elaborate on any specific aspect of this, such as hormone fluctuations or potential monitoring options?",
+  "retrieved_contexts": [],
+  "ml_analysis": {
+    "risk_probability": 0.0,
+    "risk_level": "UNKNOWN",
+    "prediction": 0,
+    "recommendation": "No medications detected in query. Please specify medications for risk assessment.",
+    "drug_analysis": {
+      "high_risk_drugs": [],
+      "moderate_risk_drugs": [],
+      "category_counts": {}
+    },
+    "patient_info": {
+      "total_drugs": 0
+    },
+    "explanation": "Unable to assess risk - no medications identified in your question.",
+    "model_confidence": 0.0,
+    "drugs_found": false
+  },
+  "faithfulness_score": 0.0,
+  "relevancy_score": 0.0,
+  "correctness_score": 0.7565217391304349,
+  "context_precision": 0.0,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.7000000000000001,
+  "drug_extraction_accuracy": 0.0,
+  "risk_assessment_validity": 0.0,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 0.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.0,
+  "response_time": 2.651819,
+  "retrieval_time": 2.651174,
+  "generation_time": 0.000617,
+  "errors": [],
+  "warnings": []
+}

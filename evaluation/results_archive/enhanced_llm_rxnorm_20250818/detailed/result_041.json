@@ -1,0 +1,204 @@
+{
+  "query": "As a 25-year-old taking Prozac, what menstrual changes should I expect?",
+  "query_type": "specific_medical",
+  "generated_answer": "Here\u2019s a concise summary based on the provided data:\n\nPROZAC was analyzed in relation to potential adverse events. The analysis revealed a LOW risk level (19.9% probability) associated with this medication.  Eight relevant cases were identified, including reports of female patients aged 34-34, 21-24, and unknown age, taking medications such as PROZAC, AMBIEN, COMPAZINE, STELARA, NEXPLANON, KORLYM, OZEMPIC, and SPIRONOLACTONE. These cases involved reported menstrual disturbance.\n\nThis analysis is based on the FAERS database. I'm a RAG model trained on adverse event reports. Please consult your healthcare provider for medical advice.\n\n*This response is informed by analysis of 8 relevant medical cases from our database.*",
+  "retrieved_contexts": [
+    {
+      "document": "Case involving female patient, aged 34, in 25-34 age group, from US, reported in 2020 Patient was taking 5 medications: AMBIEN; COMPAZINE /00013302/; PROGESTERONE; PROZAC; STELARA. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 3722,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PROZAC"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_prozac",
+      "supporting_drug": "PROZAC",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 21, in 18-24 age group, from US, reported in 2020 Patient was taking 2 medications: NEXPLANON; PROZAC. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 4010,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PROZAC"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_prozac",
+      "supporting_drug": "PROZAC",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2020 Patient was taking 5 medications: KORLYM; OZEMPIC; PROZAC; SPIRONOLACTONE; SPRINTEC. Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 4061,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PROZAC"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_prozac",
+      "supporting_drug": "PROZAC",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 28, in 25-34 age group, from US, reported in 2020 Patient was taking 2 medications: PROZAC; TAKE ACTION. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 4981,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PROZAC"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_prozac",
+      "supporting_drug": "PROZAC",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 23, in 18-24 age group, from US, reported in 2022 Patient was taking 3 medications: ABILIFY MAINTENA; ARIPIPRAZOLE; PROZAC. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 5287,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PROZAC"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_prozac",
+      "supporting_drug": "PROZAC",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 29, in 25-34 age group, from US, reported in 2020 Patient was taking 3 medications: BUSPAR; PLAN B ONE STEP; PROZAC. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 5363,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PROZAC"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 38, in 35-44 age group, from US, reported in 2020 Patient was taking 4 medications: PLAN B ONE STEP; PROZAC; UNSPECIFIED BIRTH CONTROL; VITAMIN C. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 6535,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PROZAC"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 25, in 25-34 age group, from US, reported in 2020 Patient was taking 2 medications: PLAN B ONE STEP; PROZAC. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 6547,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PROZAC"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    }
+  ],
+  "ml_analysis": {
+    "risk_probability": 0.19915399186276225,
+    "risk_level": "LOW",
+    "prediction": 0,
+    "recommendation": "Low risk detected, but continue tracking menstrual patterns as part of regular health monitoring.",
+    "drug_analysis": {
+      "high_risk_drugs": [
+        "PROZAC",
+        "PROZAC",
+        "PROZAC",
+        "PROZAC"
+      ],
+      "moderate_risk_drugs": [],
+      "category_counts": {
+        "NonMenstrual_Exclusive": 1,
+        "NonMenstrual_Dominant": 0,
+        "NonMenstrual_Strong": 1,
+        "NonMenstrual_Moderate": 0,
+        "NonMenstrual_Slight": 1,
+        "Neutral_Low": 0,
+        "Neutral_High": 0,
+        "Menstrual_Slight": 0,
+        "Menstrual_Strong": 0,
+        "Menstrual_Dominant": 1
+      }
+    },
+    "patient_info": {
+      "total_drugs": 1,
+      "age": null,
+      "weight": null,
+      "sex": "F"
+    },
+    "explanation": "Based on analysis of 1 medication(s), predicted low risk (19.9%) of menstrual disturbances.\n\nDrug category analysis:\n\u2022 NonMenstrual Exclusive: 1 drug(s)\n\u2022 NonMenstrual Strong: 1 drug(s)\n\u2022 NonMenstrual Slight: 1 drug(s)\n",
+    "model_confidence": 0.8008460081372377,
+    "model_performance": {
+      "f1_score": 0.7439153439153439,
+      "roc_auc": 0.9229350585858254,
+      "accuracy": 0.8748106270553893
+    },
+    "drugs_found": true,
+    "extracted_drugs": [
+      "PROZAC"
+    ],
+    "extracted_demographics": {
+      "sex": "F"
+    }
+  },
+  "faithfulness_score": 0.5936073059360731,
+  "relevancy_score": 0.95,
+  "correctness_score": 0.75,
+  "context_precision": 0.95,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.6375,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.5,
+  "medical_terminology_score": 0.5,
+  "case_retrieval_precision": 1.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.5,
+  "response_time": 4.709664,
+  "retrieval_time": 4.708709,
+  "generation_time": 0.000926,
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,240 @@
+{
+  "query": "As a 32-year-old taking acetaminophen, what menstrual changes should I expect?",
+  "query_type": "specific_medical",
+  "generated_answer": "Here\u2019s a concise summary of the ACETAMINOPHEN data:\n\nACETAMINOPHEN was analyzed in 10 cases. The risk assessment indicates a LOW risk level (5.7% probability). These cases involved female patients aged 25-34, from various locations (NL, CA), and included medications such as Paracetamol and Acetanophenamine.\n\nThis analysis is based on the FAERS database. I\u2019m a RAG model trained on adverse event reports. Please consult your healthcare provider for medical advice.\n\n*This response is informed by analysis of 10 relevant medical cases from our database.*",
+  "retrieved_contexts": [
+    {
+      "document": "Case involving female patient, aged 25, in 25-34 age group, from NL, reported in 2020 Patient was taking 2 medications: CLOBAZAM; PARACETAMOL. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 21,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ACETAMINOPHEN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_acetaminophen",
+      "supporting_drug": "ACETAMINOPHEN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 44, in 35-44 age group, from CA, reported in 2020 Patient was taking 16 medications including: ACETAMINOPHEN; ACTEMRA; CELEBREX (and 13 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 40,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ACETAMINOPHEN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_acetaminophen",
+      "supporting_drug": "ACETAMINOPHEN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 49, in 45-54 age group, from CA, reported in 2023 Patient was taking 17 medications including: ACETAMINOPHEN; ARTHROTEC; CITALOPRAM HYDROBROMIDE (and 14 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 48,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ACETAMINOPHEN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_acetaminophen",
+      "supporting_drug": "ACETAMINOPHEN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 51, in 45-54 age group, from CA, reported in 2021 Patient was taking 13 medications including: ACETAMINOPHEN; ACTEMRA; BENADRYL (and 10 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 56,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ACETAMINOPHEN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_acetaminophen",
+      "supporting_drug": "ACETAMINOPHEN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 50, in 45-54 age group, from MX, reported in 2020 Patient was taking 13 medications including: ACETAMINOPHEN; BUTILHIOSCINA; CLONAZEPAM (and 10 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 81,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ACETAMINOPHEN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_acetaminophen",
+      "supporting_drug": "ACETAMINOPHEN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 16, in <18 age group, from US, reported in 2020 Patient was taking 2 medications: PLAN B ONE STEP; UNSPECIFIED PAIN MEDICATIONS. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 5026,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PAIN MEDICATION"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 18, in 18-24 age group, from US, reported in 2020 Patient was taking 2 medications: PLAN B ONE STEP; UNSPECIFIED PAIN MEDICATION. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 5159,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PAIN MEDICATION"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 73, in 55+ age group, from US, reported in 2020 Patient was taking 2 medications: UNSPECIFIED PAIN MEDICATION; VIBERZI. Patient did NOT experience menstrual disturbance. Risk level: LOW RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 61272,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PAIN MEDICATION"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2022 Patient was taking 3 medications: CHRONIC PAIN MEDICATION; ONDANSETRON; OXBRYTA. Patient did NOT experience menstrual disturbance. Risk level: LOW RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 65661,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PAIN MEDICATION"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 45, in 45-54 age group, from US, reported in 2020 Patient was taking 2 medications: ALBUTERAL SULFATE INHALATION PER ACTUATION; PAIN MEDICATIONS. Patient did NOT experience menstrual disturbance. Risk level: LOW RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 109046,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PAIN MEDICATION"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    }
+  ],
+  "ml_analysis": {
+    "risk_probability": 0.05671532275741514,
+    "risk_level": "LOW",
+    "prediction": 0,
+    "recommendation": "Low risk detected, but continue tracking menstrual patterns as part of regular health monitoring.",
+    "drug_analysis": {
+      "high_risk_drugs": [
+        "ACETAMINOPHEN",
+        "ACETAMINOPHEN",
+        "ACETAMINOPHEN",
+        "ACETAMINOPHEN",
+        "ACETAMINOPHEN",
+        "ACETAMINOPHEN"
+      ],
+      "moderate_risk_drugs": [
+        "ACETAMINOPHEN"
+      ],
+      "category_counts": {
+        "NonMenstrual_Exclusive": 1,
+        "NonMenstrual_Dominant": 1,
+        "NonMenstrual_Strong": 1,
+        "NonMenstrual_Moderate": 1,
+        "NonMenstrual_Slight": 1,
+        "Neutral_Low": 1,
+        "Neutral_High": 0,
+        "Menstrual_Slight": 0,
+        "Menstrual_Strong": 0,
+        "Menstrual_Dominant": 1
+      }
+    },
+    "patient_info": {
+      "total_drugs": 1,
+      "age": null,
+      "weight": null,
+      "sex": "F"
+    },
+    "explanation": "Based on analysis of 1 medication(s), predicted low risk (5.7%) of menstrual disturbances.\n\nDrug category analysis:\n\u2022 NonMenstrual Exclusive: 1 drug(s)\n\u2022 NonMenstrual Dominant: 1 drug(s)\n\u2022 NonMenstrual Strong: 1 drug(s)\n",
+    "model_confidence": 0.9432846772425849,
+    "model_performance": {
+      "f1_score": 0.7439153439153439,
+      "roc_auc": 0.9229350585858254,
+      "accuracy": 0.8748106270553893
+    },
+    "drugs_found": true,
+    "extracted_drugs": [
+      "ACETAMINOPHEN"
+    ],
+    "extracted_demographics": {
+      "sex": "F"
+    }
+  },
+  "faithfulness_score": 0.3546099290780142,
+  "relevancy_score": 0.9499999999999998,
+  "correctness_score": 0.2909090909090909,
+  "context_precision": 0.9499999999999998,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.21250000000000002,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 1.0,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 0.6000000000000001,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.5,
+  "response_time": 5.583823,
+  "retrieval_time": 5.582854,
+  "generation_time": 0.000939,
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,40 @@
+{
+  "query": "Tell me about dysmenorrhea",
+  "query_type": "general_knowledge",
+  "generated_answer": "Okay, here\u2019s a concise explanation of dysmenorrhea:\n\n**Dysmenorrhea simply means \u201cpainful menstruation.\u201d** It\u2019s the pain that some women experience during their periods.\n\n**Here\u2019s a breakdown:**\n\n* **What causes it?** Dysmenorrhea is often caused by prostaglandins \u2013 chemicals in your body that help regulate your uterus. During menstruation, these prostaglandins build up, causing uterine muscles to contract and squeeze, leading to pain.\n* **Types:** There are different types of dysmenorrhea, ranging from mild to quite intense.\n* **Symptoms:** It can feel like cramps, aching, bloating, or a general discomfort in your lower abdomen.\n* **Severity varies:** Some women experience mild discomfort, while others have severe pain that can significantly impact their quality of life.\n\n**Please consult a healthcare provider for personalized medical advice.** \n\n---\n\n**Disclaimer:** *I am an AI Chatbot and not a medical professional. This information is for general knowledge and informational purposes only, and does not constitute medical advice. It is essential to consult with a qualified healthcare professional for any health concerns or before making any decisions related to your health or treatment.* \n\nDo you want me to elaborate on any specific aspect of dysmenorrhea, like potential causes or treatment options?",
+  "retrieved_contexts": [],
+  "ml_analysis": {
+    "risk_probability": 0.0,
+    "risk_level": "UNKNOWN",
+    "prediction": 0,
+    "recommendation": "No medications detected in query. Please specify medications for risk assessment.",
+    "drug_analysis": {
+      "high_risk_drugs": [],
+      "moderate_risk_drugs": [],
+      "category_counts": {}
+    },
+    "patient_info": {
+      "total_drugs": 0
+    },
+    "explanation": "Unable to assess risk - no medications identified in your question.",
+    "model_confidence": 0.0,
+    "drugs_found": false
+  },
+  "faithfulness_score": 0.0,
+  "relevancy_score": 0.0,
+  "correctness_score": 0.27272727272727276,
+  "context_precision": 0.0,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.6066666666666667,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.0,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 0.2,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.0,
+  "response_time": 2.516146,
+  "retrieval_time": 2.515515,
+  "generation_time": 0.000537,
+  "errors": [],
+  "warnings": []
+}

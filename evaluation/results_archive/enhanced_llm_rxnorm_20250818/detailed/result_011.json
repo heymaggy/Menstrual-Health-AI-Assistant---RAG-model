@@ -1,0 +1,252 @@
+{
+  "query": "I take the pill and Synthroid. How do these interact with my cycle?",
+  "query_type": "specific_medical",
+  "generated_answer": "Here\u2019s a concise summary based on the provided data:\n\nTwo medications \u2013 PILL and SYNTHROID \u2013 were analyzed in relation to adverse events reported in the FAERS database. The analysis indicates a moderate risk level (55.6% probability) associated with these medications.  The cases include reports of female patients aged 28-34, from the United States, taking 2 medications: MYORISAN and UNSPECIFIED BIRTH CONTROL PILLS, and PLAN B ONE STEP and UNSPECIFIED BIRTH CONTROL PILLS.\n\nThis analysis is based on the FAERS database. I'm a RAG model trained on adverse event reports. Please consult your healthcare provider for medical advice.\n\n*This response is informed by analysis of 10 relevant medical cases from our database.*",
+  "retrieved_contexts": [
+    {
+      "document": "Case involving female patient, aged 28, in 25-34 age group, from US, reported in 2020 Patient was taking 2 medications: MYORISAN; UNSPECIFIED BIRTH CONTROL PILLS. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1686,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PILL"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_pill",
+      "supporting_drug": "PILL",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2020 Patient was taking 2 medications: PLAN B ONE STEP; UNSPECIFIED BIRTH CONTROL PILL. Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1942,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PILL"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_pill",
+      "supporting_drug": "PILL",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 31, in 25-34 age group, from US, reported in 2020 Patient was taking 2 medications: PLAN B ONE STEP; UNSPECIFIED BIRTH CONTROL PILL. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1948,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PILL"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_pill",
+      "supporting_drug": "PILL",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 18, in 18-24 age group, from US, reported in 2020 Patient was taking 2 medications: PLAN B ONE STEP; UNSPECIFIED ALLERGY PILL. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 2104,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PILL"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_pill",
+      "supporting_drug": "PILL",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 49, in 45-54 age group, from CA, reported in 2024 Patient was taking 5 medications: DOMPERIDONE; METOCLOPRAMIDE; SANDOSTATIN LAR DEPOT; SYNTHROID; TORADOL. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 5,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "SYNTHROID"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_synthroid",
+      "supporting_drug": "SYNTHROID",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 70, in 55+ age group, from US, reported in 2022 Patient was taking 3 medications: FISH OIL; PREMPRO; SYNTHROID. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 55,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "SYNTHROID"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_synthroid",
+      "supporting_drug": "SYNTHROID",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 52, in 45-54 age group, from US, reported in 2020 Patient was taking 3 medications: DITROPAN; SYNTHROID; TERIFLUNOMIDE. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 61,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "SYNTHROID"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_synthroid",
+      "supporting_drug": "SYNTHROID",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2022 Patient was taking 5 medications: ARMOUR THYROID; CYMBALTA; IMIPRAMINE; SYNTHROID; XYREM. Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 155,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "SYNTHROID"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_synthroid",
+      "supporting_drug": "SYNTHROID",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 46, in 45-54 age group, from US, reported in 2020 Patient was taking 3 medications: SYNTHROID; XYREM; ZOLOFT. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 157,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "SYNTHROID"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_synthroid",
+      "supporting_drug": "SYNTHROID",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 75, in 55+ age group, from US, reported in 2020 Patient was taking 4 medications: BLOOD PRESSURE WITH WATER PILL; GOLYTELY; SYNTHROID; TYLENOL. Patient did NOT experience menstrual disturbance. Risk level: LOW RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 122045,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "SYNTHROID",
+        "PILL"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 20,
+      "final_score": 20.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    }
+  ],
+  "ml_analysis": {
+    "risk_probability": 0.5559982020393369,
+    "risk_level": "MODERATE",
+    "prediction": 1,
+    "recommendation": "Monitor menstrual patterns closely and discuss any changes with healthcare provider.",
+    "drug_analysis": {
+      "high_risk_drugs": [
+        "PILL",
+        "SYNTHROID",
+        "PILL",
+        "SYNTHROID",
+        "PILL",
+        "SYNTHROID",
+        "PILL",
+        "PILL",
+        "PILL",
+        "PILL",
+        "SYNTHROID"
+      ],
+      "moderate_risk_drugs": [
+        "PILL",
+        "PILL"
+      ],
+      "category_counts": {
+        "NonMenstrual_Exclusive": 2,
+        "NonMenstrual_Dominant": 0,
+        "NonMenstrual_Strong": 2,
+        "NonMenstrual_Moderate": 2,
+        "NonMenstrual_Slight": 1,
+        "Neutral_Low": 1,
+        "Neutral_High": 1,
+        "Menstrual_Slight": 1,
+        "Menstrual_Strong": 1,
+        "Menstrual_Dominant": 2
+      }
+    },
+    "patient_info": {
+      "total_drugs": 2,
+      "age": null,
+      "weight": null,
+      "sex": "F"
+    },
+    "explanation": "Based on analysis of 2 medication(s), predicted moderate risk (55.6%) of menstrual disturbances.\n\nDrug category analysis:\n\u2022 NonMenstrual Exclusive: 2 drug(s)\n\u2022 NonMenstrual Strong: 2 drug(s)\n\u2022 NonMenstrual Moderate: 2 drug(s)\n",
+    "model_confidence": 0.5559982020393369,
+    "model_performance": {
+      "f1_score": 0.7439153439153439,
+      "roc_auc": 0.9229350585858254,
+      "accuracy": 0.8748106270553893
+    },
+    "drugs_found": true,
+    "extracted_drugs": [
+      "PILL",
+      "SYNTHROID"
+    ],
+    "extracted_demographics": {
+      "sex": "F"
+    }
+  },
+  "faithfulness_score": 0.76,
+  "relevancy_score": 0.9499999999999998,
+  "correctness_score": 0.30434782608695654,
+  "context_precision": 0.9499999999999998,
+  "context_recall": 1.0,
+  "answer_relevancy": 0.3642857142857143,
+  "drug_extraction_accuracy": 0.5,
+  "risk_assessment_validity": 0.5,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 1.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.5,
+  "response_time": 5.147757,
+  "retrieval_time": 5.147033,
+  "generation_time": 0.000689,
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,40 @@
+{
+  "query": "I'm a 22-year-old working professional taking Advil. Is this safe for my menstrual cycle?",
+  "query_type": "general_knowledge",
+  "generated_answer": "Okay, let\u2019s break this down. Taking Advil (ibuprofen) during your menstrual cycle can be a bit tricky, but it\u2019s generally safe *if* you understand the potential effects.\n\nHere\u2019s the explanation:\n\n**Inflammation is a part of your cycle.** Your menstrual cycle causes some slight inflammation in your body, primarily in the uterine lining. Advil, being an anti-inflammatory medication, can actually *increase* this inflammation, which can lead to symptoms like cramps, bloating, and increased pain.\n\n**However, it\u2019s not a huge deal if you take it sparingly.** The amount of inflammation is usually mild and temporary.  It\u2019s often better to manage these symptoms with other methods like rest, hydration, and gentle movement, rather than relying solely on Advil. \n\n**It\u2019s important to note:**  The severity of your symptoms could vary.  If you experience significant pain, fatigue, or other concerning symptoms, it\u2019s best to discuss it with your doctor.\n\n**Please consult a healthcare provider for personalized medical advice.**\n\n---\n\n**Disclaimer:** *I am an AI Chatbot and not a medical professional. This information is for general knowledge and informational purposes only, and does not constitute medical advice. It is essential to consult with a qualified healthcare professional for any health concerns or before making any decisions related to your health or treatment.*",
+  "retrieved_contexts": [],
+  "ml_analysis": {
+    "risk_probability": 0.0,
+    "risk_level": "UNKNOWN",
+    "prediction": 0,
+    "recommendation": "No medications detected in query. Please specify medications for risk assessment.",
+    "drug_analysis": {
+      "high_risk_drugs": [],
+      "moderate_risk_drugs": [],
+      "category_counts": {}
+    },
+    "patient_info": {
+      "total_drugs": 0
+    },
+    "explanation": "Unable to assess risk - no medications identified in your question.",
+    "model_confidence": 0.0,
+    "drugs_found": false
+  },
+  "faithfulness_score": 0.0,
+  "relevancy_score": 0.0,
+  "correctness_score": 0.8,
+  "context_precision": 0.0,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.8,
+  "drug_extraction_accuracy": 0.0,
+  "risk_assessment_validity": 0.0,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 0.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.0,
+  "response_time": 2.65614,
+  "retrieval_time": 2.655359,
+  "generation_time": 0.000721,
+  "errors": [],
+  "warnings": []
+}

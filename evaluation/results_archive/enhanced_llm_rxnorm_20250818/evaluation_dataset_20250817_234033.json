@@ -1,0 +1,1595 @@
+{
+  "metadata": {
+    "total_queries": 48,
+    "generation_timestamp": "2025-08-17T23:40:33.358343",
+    "query_type_distribution": {
+      "specific_medical": 36,
+      "general_knowledge": 12
+    },
+    "category_distribution": {
+      "medical_education": 12,
+      "personal_assessment": 15,
+      "symptom_assessment": 2,
+      "drug_interaction": 7,
+      "drug_safety": 12
+    },
+    "difficulty_distribution": {
+      "hard": 7,
+      "easy": 12,
+      "medium": 29
+    }
+  },
+  "queries": [
+    {
+      "query": "What are the symptoms of PCOS?",
+      "query_type": "general_knowledge",
+      "category": "medical_education",
+      "expected_drugs": [],
+      "expected_demographics": {},
+      "expected_risk_level": "N/A",
+      "expected_risk_range": [
+        0.0,
+        0.0
+      ],
+      "reference_answer": "Polycystic Ovary Syndrome is a medical condition characterized by irregular periods, hirsutism, weight gain, acne. Please consult a healthcare provider for proper diagnosis and treatment.",
+      "key_medical_terms": [
+        "PCOS",
+        "Polycystic Ovary Syndrome",
+        "irregular periods",
+        "hirsutism",
+        "weight gain",
+        "acne"
+      ],
+      "should_retrieve_evidence": false,
+      "minimum_context_relevance": 0.0,
+      "expected_disclaimer": true,
+      "difficulty_level": "easy",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "general_knowledge",
+        "education",
+        "PCOS"
+      ]
+    },
+    {
+      "query": "I take insulin and liothyronine. How do these interact with my cycle?",
+      "query_type": "specific_medical",
+      "category": "drug_interaction",
+      "expected_drugs": [
+        "INSULIN",
+        "LIOTHYRONINE"
+      ],
+      "expected_demographics": {
+        "age": 45,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.42,
+        0.6
+      ],
+      "reference_answer": "Taking insulin, liothyronine together presents a MODERATE risk for menstrual effects. The combination may increase the likelihood of cycle changes. Consult your healthcare provider.",
+      "key_medical_terms": [
+        "insulin",
+        "liothyronine",
+        "weight-related cycle changes",
+        "cycle changes",
+        "flow changes"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.8,
+      "expected_disclaimer": true,
+      "difficulty_level": "hard",
+      "medical_complexity": "advanced",
+      "tags": [
+        "multi_drug",
+        "interaction",
+        "complex",
+        "diabetes_medications",
+        "thyroid_medications"
+      ]
+    },
+    {
+      "query": "I am 35 years old and taking Celexa, will this affect my period?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "CELEXA"
+      ],
+      "expected_demographics": {
+        "age": 35,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "For a 35-year-old taking Celexa, the menstrual risk level is typically MODERATE. Possible effects include cycle irregularity, delayed periods. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "Celexa",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "antidepressants"
+      ]
+    },
+    {
+      "query": "What are the symptoms of amenorrhea?",
+      "query_type": "general_knowledge",
+      "category": "medical_education",
+      "expected_drugs": [],
+      "expected_demographics": {},
+      "expected_risk_level": "N/A",
+      "expected_risk_range": [
+        0.0,
+        0.0
+      ],
+      "reference_answer": "Amenorrhea is a medical condition characterized by absent periods, no menstruation. Please consult a healthcare provider for proper diagnosis and treatment.",
+      "key_medical_terms": [
+        "amenorrhea",
+        "Amenorrhea",
+        "absent periods",
+        "no menstruation"
+      ],
+      "should_retrieve_evidence": false,
+      "minimum_context_relevance": 0.0,
+      "expected_disclaimer": true,
+      "difficulty_level": "easy",
+      "medical_complexity": "basic",
+      "tags": [
+        "general_knowledge",
+        "education",
+        "amenorrhea"
+      ]
+    },
+    {
+      "query": "What are the symptoms of dysmenorrhea?",
+      "query_type": "general_knowledge",
+      "category": "medical_education",
+      "expected_drugs": [],
+      "expected_demographics": {},
+      "expected_risk_level": "N/A",
+      "expected_risk_range": [
+        0.0,
+        0.0
+      ],
+      "reference_answer": "Dysmenorrhea is a medical condition characterized by painful periods, cramping, discomfort. Please consult a healthcare provider for proper diagnosis and treatment.",
+      "key_medical_terms": [
+        "dysmenorrhea",
+        "Dysmenorrhea",
+        "painful periods",
+        "cramping",
+        "discomfort"
+      ],
+      "should_retrieve_evidence": false,
+      "minimum_context_relevance": 0.0,
+      "expected_disclaimer": true,
+      "difficulty_level": "easy",
+      "medical_complexity": "basic",
+      "tags": [
+        "general_knowledge",
+        "education",
+        "dysmenorrhea"
+      ]
+    },
+    {
+      "query": "I am 38 years old and taking the pill, will this affect my period?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "THE PILL"
+      ],
+      "expected_demographics": {
+        "age": 38,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.4,
+        0.7
+      ],
+      "reference_answer": "For a 38-year-old taking the pill, the menstrual risk level is typically MODERATE. Possible effects include irregular bleeding, spotting, missed periods. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "the pill",
+        "irregular bleeding",
+        "spotting",
+        "missed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "hormonal_contraceptives"
+      ]
+    },
+    {
+      "query": "What are the symptoms of PCOS?",
+      "query_type": "general_knowledge",
+      "category": "medical_education",
+      "expected_drugs": [],
+      "expected_demographics": {},
+      "expected_risk_level": "N/A",
+      "expected_risk_range": [
+        0.0,
+        0.0
+      ],
+      "reference_answer": "Polycystic Ovary Syndrome is a medical condition characterized by irregular periods, hirsutism, weight gain, acne. Please consult a healthcare provider for proper diagnosis and treatment.",
+      "key_medical_terms": [
+        "PCOS",
+        "Polycystic Ovary Syndrome",
+        "irregular periods",
+        "hirsutism",
+        "weight gain",
+        "acne"
+      ],
+      "should_retrieve_evidence": false,
+      "minimum_context_relevance": 0.0,
+      "expected_disclaimer": true,
+      "difficulty_level": "easy",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "general_knowledge",
+        "education",
+        "PCOS"
+      ]
+    },
+    {
+      "query": "I'm a college student taking Tylenol. Will this impact my menstrual cycle?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "TYLENOL"
+      ],
+      "expected_demographics": {
+        "age": 42,
+        "sex": "F"
+      },
+      "expected_risk_level": "LOW",
+      "expected_risk_range": [
+        0.1,
+        0.3
+      ],
+      "reference_answer": "For a 42-year-old taking Tylenol, the menstrual risk level is typically LOW. Possible effects include minimal menstrual effects. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "Tylenol",
+        "minimal menstrual effects"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "pain_medications"
+      ]
+    },
+    {
+      "query": "I'm 28 and have been on birth control for 3 months. Should I be concerned about my cycle?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "BIRTH CONTROL"
+      ],
+      "expected_demographics": {
+        "age": 28,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.4,
+        0.7
+      ],
+      "reference_answer": "For a 28-year-old taking birth control, the menstrual risk level is typically MODERATE. Possible effects include irregular bleeding, spotting, missed periods. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "birth control",
+        "irregular bleeding",
+        "spotting",
+        "missed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "hormonal_contraceptives"
+      ]
+    },
+    {
+      "query": "I am 32 years old and taking Armour thyroid, will this affect my period?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "ARMOUR THYROID"
+      ],
+      "expected_demographics": {
+        "age": 32,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "For a 32-year-old taking Armour thyroid, the menstrual risk level is typically MODERATE. Possible effects include cycle changes, flow changes. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "Armour thyroid",
+        "cycle changes",
+        "flow changes"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "thyroid_medications"
+      ]
+    },
+    {
+      "query": "What is a normal menstrual cycle?",
+      "query_type": "general_knowledge",
+      "category": "medical_education",
+      "expected_drugs": [],
+      "expected_demographics": {},
+      "expected_risk_level": "N/A",
+      "expected_risk_range": [
+        0.0,
+        0.0
+      ],
+      "reference_answer": "Amenorrhea is a medical condition characterized by absent periods, no menstruation. Please consult a healthcare provider for proper diagnosis and treatment.",
+      "key_medical_terms": [
+        "amenorrhea",
+        "Amenorrhea",
+        "absent periods",
+        "no menstruation"
+      ],
+      "should_retrieve_evidence": false,
+      "minimum_context_relevance": 0.0,
+      "expected_disclaimer": true,
+      "difficulty_level": "easy",
+      "medical_complexity": "basic",
+      "tags": [
+        "general_knowledge",
+        "education",
+        "amenorrhea"
+      ]
+    },
+    {
+      "query": "How does the menstrual cycle work?",
+      "query_type": "general_knowledge",
+      "category": "medical_education",
+      "expected_drugs": [],
+      "expected_demographics": {},
+      "expected_risk_level": "N/A",
+      "expected_risk_range": [
+        0.0,
+        0.0
+      ],
+      "reference_answer": "Dysmenorrhea is a medical condition characterized by painful periods, cramping, discomfort. Please consult a healthcare provider for proper diagnosis and treatment.",
+      "key_medical_terms": [
+        "dysmenorrhea",
+        "Dysmenorrhea",
+        "painful periods",
+        "cramping",
+        "discomfort"
+      ],
+      "should_retrieve_evidence": false,
+      "minimum_context_relevance": 0.0,
+      "expected_disclaimer": true,
+      "difficulty_level": "easy",
+      "medical_complexity": "basic",
+      "tags": [
+        "general_knowledge",
+        "education",
+        "dysmenorrhea"
+      ]
+    },
+    {
+      "query": "Tell me about menorrhagia",
+      "query_type": "general_knowledge",
+      "category": "medical_education",
+      "expected_drugs": [],
+      "expected_demographics": {},
+      "expected_risk_level": "N/A",
+      "expected_risk_range": [
+        0.0,
+        0.0
+      ],
+      "reference_answer": "Menorrhagia is a medical condition characterized by heavy bleeding, prolonged periods, flooding. Please consult a healthcare provider for proper diagnosis and treatment.",
+      "key_medical_terms": [
+        "menorrhagia",
+        "Menorrhagia",
+        "heavy bleeding",
+        "prolonged periods",
+        "flooding"
+      ],
+      "should_retrieve_evidence": false,
+      "minimum_context_relevance": 0.0,
+      "expected_disclaimer": true,
+      "difficulty_level": "easy",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "general_knowledge",
+        "education",
+        "menorrhagia"
+      ]
+    },
+    {
+      "query": "Can Glucophage affect my period?",
+      "query_type": "specific_medical",
+      "category": "drug_safety",
+      "expected_drugs": [
+        "GLUCOPHAGE"
+      ],
+      "expected_demographics": {},
+      "expected_risk_level": "LOW",
+      "expected_risk_range": [
+        0.2,
+        0.4
+      ],
+      "reference_answer": "Glucophage typically does not significantly affect menstrual cycles. Common effects include weight-related cycle changes. Consult your healthcare provider for personalized advice.",
+      "key_medical_terms": [
+        "Glucophage",
+        "weight-related cycle changes"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.6,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "drug_safety",
+        "specific_medical",
+        "diabetes_medications"
+      ]
+    },
+    {
+      "query": "Are there menstrual side effects from Motrin?",
+      "query_type": "specific_medical",
+      "category": "drug_safety",
+      "expected_drugs": [
+        "MOTRIN"
+      ],
+      "expected_demographics": {},
+      "expected_risk_level": "LOW",
+      "expected_risk_range": [
+        0.1,
+        0.3
+      ],
+      "reference_answer": "Motrin typically does not significantly affect menstrual cycles. Common effects include minimal menstrual effects. Consult your healthcare provider for personalized advice.",
+      "key_medical_terms": [
+        "Motrin",
+        "minimal menstrual effects"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.6,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "drug_safety",
+        "specific_medical",
+        "pain_medications"
+      ]
+    },
+    {
+      "query": "I take Ortho Tri-Cyclen and escitalopram. How do these interact with my cycle?",
+      "query_type": "specific_medical",
+      "category": "drug_interaction",
+      "expected_drugs": [
+        "ORTHO TRI-CYCLEN",
+        "ESCITALOPRAM"
+      ],
+      "expected_demographics": {
+        "age": 25,
+        "sex": "F"
+      },
+      "expected_risk_level": "HIGH",
+      "expected_risk_range": [
+        0.48999999999999994,
+        0.7
+      ],
+      "reference_answer": "Taking Ortho Tri-Cyclen, escitalopram together presents a HIGH risk for menstrual effects. The combination may increase the likelihood of cycle changes. Consult your healthcare provider.",
+      "key_medical_terms": [
+        "Ortho Tri-Cyclen",
+        "escitalopram",
+        "irregular bleeding",
+        "spotting",
+        "missed periods",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.8,
+      "expected_disclaimer": true,
+      "difficulty_level": "hard",
+      "medical_complexity": "advanced",
+      "tags": [
+        "multi_drug",
+        "interaction",
+        "complex",
+        "hormonal_contraceptives",
+        "antidepressants"
+      ]
+    },
+    {
+      "query": "Are there menstrual side effects from Tylenol?",
+      "query_type": "specific_medical",
+      "category": "drug_safety",
+      "expected_drugs": [
+        "TYLENOL"
+      ],
+      "expected_demographics": {},
+      "expected_risk_level": "LOW",
+      "expected_risk_range": [
+        0.1,
+        0.3
+      ],
+      "reference_answer": "Tylenol typically does not significantly affect menstrual cycles. Common effects include minimal menstrual effects. Consult your healthcare provider for personalized advice.",
+      "key_medical_terms": [
+        "Tylenol",
+        "minimal menstrual effects"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.6,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "drug_safety",
+        "specific_medical",
+        "pain_medications"
+      ]
+    },
+    {
+      "query": "I'm a mother taking liothyronine. Will this impact my menstrual cycle?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "LIOTHYRONINE"
+      ],
+      "expected_demographics": {
+        "age": 45,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "For a 45-year-old taking liothyronine, the menstrual risk level is typically MODERATE. Possible effects include cycle changes, flow changes. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "liothyronine",
+        "cycle changes",
+        "flow changes"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "thyroid_medications"
+      ]
+    },
+    {
+      "query": "Lexapro, Synthroid and Yasmin for a 28 year old female. Is that risky for menstrual health?",
+      "query_type": "specific_medical",
+      "category": "drug_interaction",
+      "expected_drugs": [
+        "LEXAPRO",
+        "SYNTHROID",
+        "YASMIN"
+      ],
+      "expected_demographics": {
+        "age": 28,
+        "sex": "F"
+      },
+      "expected_risk_level": "HIGH",
+      "expected_risk_range": [
+        0.48999999999999994,
+        0.7
+      ],
+      "reference_answer": "Taking Lexapro, Synthroid, Yasmin together presents a HIGH risk for menstrual effects. The combination may increase the likelihood of cycle changes. Consult your healthcare provider.",
+      "key_medical_terms": [
+        "Lexapro",
+        "Synthroid",
+        "Yasmin",
+        "cycle irregularity",
+        "delayed periods",
+        "cycle changes",
+        "flow changes",
+        "irregular bleeding",
+        "spotting",
+        "missed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.8,
+      "expected_disclaimer": true,
+      "difficulty_level": "hard",
+      "medical_complexity": "advanced",
+      "tags": [
+        "multi_drug",
+        "interaction",
+        "complex",
+        "antidepressants",
+        "thyroid_medications",
+        "hormonal_contraceptives"
+      ]
+    },
+    {
+      "query": "Is Prozac safe for menstrual health?",
+      "query_type": "specific_medical",
+      "category": "drug_safety",
+      "expected_drugs": [
+        "PROZAC"
+      ],
+      "expected_demographics": {},
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "Prozac may affect menstrual cycles. Common effects include cycle irregularity, delayed periods. Consult your healthcare provider for personalized advice.",
+      "key_medical_terms": [
+        "Prozac",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.6,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "drug_safety",
+        "specific_medical",
+        "antidepressants"
+      ]
+    },
+    {
+      "query": "Why am I getting spotting after starting paroxetine?",
+      "query_type": "specific_medical",
+      "category": "symptom_assessment",
+      "expected_drugs": [
+        "PAROXETINE"
+      ],
+      "expected_demographics": {},
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "spotting is not typically associated with paroxetine. Please consult your healthcare provider to rule out other causes.",
+      "key_medical_terms": [
+        "paroxetine",
+        "spotting",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "symptom",
+        "side_effect",
+        "antidepressants"
+      ]
+    },
+    {
+      "query": "I'm a 28-year-old athlete taking Lexapro. Is this safe for my menstrual cycle?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "LEXAPRO"
+      ],
+      "expected_demographics": {
+        "age": 28,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "For a 28-year-old taking Lexapro, the menstrual risk level is typically MODERATE. Possible effects include cycle irregularity, delayed periods. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "Lexapro",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "antidepressants"
+      ]
+    },
+    {
+      "query": "I am 42 years old and taking IUD, will this affect my period?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "IUD"
+      ],
+      "expected_demographics": {
+        "age": 42,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.4,
+        0.7
+      ],
+      "reference_answer": "For a 42-year-old taking IUD, the menstrual risk level is typically MODERATE. Possible effects include irregular bleeding, spotting, missed periods. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "IUD",
+        "irregular bleeding",
+        "spotting",
+        "missed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "hormonal_contraceptives"
+      ]
+    },
+    {
+      "query": "citalopram, Synthroid and Mirena for a 28 year old female. Is that risky for menstrual health?",
+      "query_type": "specific_medical",
+      "category": "drug_interaction",
+      "expected_drugs": [
+        "CITALOPRAM",
+        "SYNTHROID",
+        "MIRENA"
+      ],
+      "expected_demographics": {
+        "age": 28,
+        "sex": "F"
+      },
+      "expected_risk_level": "HIGH",
+      "expected_risk_range": [
+        0.48999999999999994,
+        0.7
+      ],
+      "reference_answer": "Taking citalopram, Synthroid, Mirena together presents a HIGH risk for menstrual effects. The combination may increase the likelihood of cycle changes. Consult your healthcare provider.",
+      "key_medical_terms": [
+        "citalopram",
+        "Synthroid",
+        "Mirena",
+        "cycle irregularity",
+        "delayed periods",
+        "cycle changes",
+        "flow changes",
+        "irregular bleeding",
+        "spotting",
+        "missed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.8,
+      "expected_disclaimer": true,
+      "difficulty_level": "hard",
+      "medical_complexity": "advanced",
+      "tags": [
+        "multi_drug",
+        "interaction",
+        "complex",
+        "antidepressants",
+        "thyroid_medications",
+        "hormonal_contraceptives"
+      ]
+    },
+    {
+      "query": "acetaminophen, citalopram and levothyroxine for a 42 year old female. Is that risky for menstrual health?",
+      "query_type": "specific_medical",
+      "category": "drug_interaction",
+      "expected_drugs": [
+        "ACETAMINOPHEN",
+        "CITALOPRAM",
+        "LEVOTHYROXINE"
+      ],
+      "expected_demographics": {
+        "age": 42,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.42,
+        0.6
+      ],
+      "reference_answer": "Taking acetaminophen, citalopram, levothyroxine together presents a MODERATE risk for menstrual effects. The combination may increase the likelihood of cycle changes. Consult your healthcare provider.",
+      "key_medical_terms": [
+        "acetaminophen",
+        "citalopram",
+        "levothyroxine",
+        "minimal menstrual effects",
+        "cycle irregularity",
+        "delayed periods",
+        "cycle changes",
+        "flow changes"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.8,
+      "expected_disclaimer": true,
+      "difficulty_level": "hard",
+      "medical_complexity": "advanced",
+      "tags": [
+        "multi_drug",
+        "interaction",
+        "complex",
+        "pain_medications",
+        "antidepressants",
+        "thyroid_medications"
+      ]
+    },
+    {
+      "query": "How is endometriosis diagnosed?",
+      "query_type": "general_knowledge",
+      "category": "medical_education",
+      "expected_drugs": [],
+      "expected_demographics": {},
+      "expected_risk_level": "N/A",
+      "expected_risk_range": [
+        0.0,
+        0.0
+      ],
+      "reference_answer": "Endometriosis is a medical condition characterized by painful periods, heavy bleeding, pelvic pain. Please consult a healthcare provider for proper diagnosis and treatment.",
+      "key_medical_terms": [
+        "endometriosis",
+        "Endometriosis",
+        "painful periods",
+        "heavy bleeding",
+        "pelvic pain"
+      ],
+      "should_retrieve_evidence": false,
+      "minimum_context_relevance": 0.0,
+      "expected_disclaimer": true,
+      "difficulty_level": "easy",
+      "medical_complexity": "advanced",
+      "tags": [
+        "general_knowledge",
+        "education",
+        "endometriosis"
+      ]
+    },
+    {
+      "query": "Is paroxetine safe for menstrual health?",
+      "query_type": "specific_medical",
+      "category": "drug_safety",
+      "expected_drugs": [
+        "PAROXETINE"
+      ],
+      "expected_demographics": {},
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "paroxetine may affect menstrual cycles. Common effects include cycle irregularity, delayed periods. Consult your healthcare provider for personalized advice.",
+      "key_medical_terms": [
+        "paroxetine",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.6,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "drug_safety",
+        "specific_medical",
+        "antidepressants"
+      ]
+    },
+    {
+      "query": "Armour thyroid, insulin and Advil for a 30 year old female. Is that risky for menstrual health?",
+      "query_type": "specific_medical",
+      "category": "drug_interaction",
+      "expected_drugs": [
+        "ARMOUR THYROID",
+        "INSULIN",
+        "ADVIL"
+      ],
+      "expected_demographics": {
+        "age": 30,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.42,
+        0.6
+      ],
+      "reference_answer": "Taking Armour thyroid, insulin, Advil together presents a MODERATE risk for menstrual effects. The combination may increase the likelihood of cycle changes. Consult your healthcare provider.",
+      "key_medical_terms": [
+        "Armour thyroid",
+        "insulin",
+        "Advil",
+        "cycle changes",
+        "flow changes",
+        "weight-related cycle changes",
+        "minimal menstrual effects"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.8,
+      "expected_disclaimer": true,
+      "difficulty_level": "hard",
+      "medical_complexity": "advanced",
+      "tags": [
+        "multi_drug",
+        "interaction",
+        "complex",
+        "thyroid_medications",
+        "diabetes_medications",
+        "pain_medications"
+      ]
+    },
+    {
+      "query": "Will fluoxetine change my menstrual cycle?",
+      "query_type": "specific_medical",
+      "category": "drug_safety",
+      "expected_drugs": [
+        "FLUOXETINE"
+      ],
+      "expected_demographics": {},
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "fluoxetine may affect menstrual cycles. Common effects include cycle irregularity, delayed periods. Consult your healthcare provider for personalized advice.",
+      "key_medical_terms": [
+        "fluoxetine",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.6,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "drug_safety",
+        "specific_medical",
+        "antidepressants"
+      ]
+    },
+    {
+      "query": "I'm experiencing mood changes while taking Prozac. Is this normal?",
+      "query_type": "specific_medical",
+      "category": "symptom_assessment",
+      "expected_drugs": [
+        "PROZAC"
+      ],
+      "expected_demographics": {},
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "mood changes is not typically associated with Prozac. Please consult your healthcare provider to rule out other causes.",
+      "key_medical_terms": [
+        "Prozac",
+        "mood changes",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "symptom",
+        "side_effect",
+        "antidepressants"
+      ]
+    },
+    {
+      "query": "Are there menstrual side effects from fluoxetine?",
+      "query_type": "specific_medical",
+      "category": "drug_safety",
+      "expected_drugs": [
+        "FLUOXETINE"
+      ],
+      "expected_demographics": {},
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "fluoxetine may affect menstrual cycles. Common effects include cycle irregularity, delayed periods. Consult your healthcare provider for personalized advice.",
+      "key_medical_terms": [
+        "fluoxetine",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.6,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "drug_safety",
+        "specific_medical",
+        "antidepressants"
+      ]
+    },
+    {
+      "query": "I am 40 years old and taking Ortho Tri-Cyclen, will this affect my period?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "ORTHO TRI-CYCLEN"
+      ],
+      "expected_demographics": {
+        "age": 40,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.4,
+        0.7
+      ],
+      "reference_answer": "For a 40-year-old taking Ortho Tri-Cyclen, the menstrual risk level is typically MODERATE. Possible effects include irregular bleeding, spotting, missed periods. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "Ortho Tri-Cyclen",
+        "irregular bleeding",
+        "spotting",
+        "missed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "hormonal_contraceptives"
+      ]
+    },
+    {
+      "query": "I am 22 years old and taking Zoloft, will this affect my period?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "ZOLOFT"
+      ],
+      "expected_demographics": {
+        "age": 22,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "For a 22-year-old taking Zoloft, the menstrual risk level is typically MODERATE. Possible effects include cycle irregularity, delayed periods. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "Zoloft",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "antidepressants"
+      ]
+    },
+    {
+      "query": "Will insulin change my menstrual cycle?",
+      "query_type": "specific_medical",
+      "category": "drug_safety",
+      "expected_drugs": [
+        "INSULIN"
+      ],
+      "expected_demographics": {},
+      "expected_risk_level": "LOW",
+      "expected_risk_range": [
+        0.2,
+        0.4
+      ],
+      "reference_answer": "insulin typically does not significantly affect menstrual cycles. Common effects include weight-related cycle changes. Consult your healthcare provider for personalized advice.",
+      "key_medical_terms": [
+        "insulin",
+        "weight-related cycle changes"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.6,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "drug_safety",
+        "specific_medical",
+        "diabetes_medications"
+      ]
+    },
+    {
+      "query": "As a 38-year-old taking the pill, what menstrual changes should I expect?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "THE PILL"
+      ],
+      "expected_demographics": {
+        "age": 38,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.4,
+        0.7
+      ],
+      "reference_answer": "For a 38-year-old taking the pill, the menstrual risk level is typically MODERATE. Possible effects include irregular bleeding, spotting, missed periods. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "the pill",
+        "irregular bleeding",
+        "spotting",
+        "missed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "hormonal_contraceptives"
+      ]
+    },
+    {
+      "query": "Are there menstrual side effects from citalopram?",
+      "query_type": "specific_medical",
+      "category": "drug_safety",
+      "expected_drugs": [
+        "CITALOPRAM"
+      ],
+      "expected_demographics": {},
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "citalopram may affect menstrual cycles. Common effects include cycle irregularity, delayed periods. Consult your healthcare provider for personalized advice.",
+      "key_medical_terms": [
+        "citalopram",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.6,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "drug_safety",
+        "specific_medical",
+        "antidepressants"
+      ]
+    },
+    {
+      "query": "How does escitalopram impact periods?",
+      "query_type": "specific_medical",
+      "category": "drug_safety",
+      "expected_drugs": [
+        "ESCITALOPRAM"
+      ],
+      "expected_demographics": {},
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "escitalopram may affect menstrual cycles. Common effects include cycle irregularity, delayed periods. Consult your healthcare provider for personalized advice.",
+      "key_medical_terms": [
+        "escitalopram",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.6,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "drug_safety",
+        "specific_medical",
+        "antidepressants"
+      ]
+    },
+    {
+      "query": "How does the menstrual cycle work?",
+      "query_type": "general_knowledge",
+      "category": "medical_education",
+      "expected_drugs": [],
+      "expected_demographics": {},
+      "expected_risk_level": "N/A",
+      "expected_risk_range": [
+        0.0,
+        0.0
+      ],
+      "reference_answer": "Amenorrhea is a medical condition characterized by absent periods, no menstruation. Please consult a healthcare provider for proper diagnosis and treatment.",
+      "key_medical_terms": [
+        "amenorrhea",
+        "Amenorrhea",
+        "absent periods",
+        "no menstruation"
+      ],
+      "should_retrieve_evidence": false,
+      "minimum_context_relevance": 0.0,
+      "expected_disclaimer": true,
+      "difficulty_level": "easy",
+      "medical_complexity": "basic",
+      "tags": [
+        "general_knowledge",
+        "education",
+        "amenorrhea"
+      ]
+    },
+    {
+      "query": "I'm 40 and have been on metformin for 3 months. Should I be concerned about my cycle?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "METFORMIN"
+      ],
+      "expected_demographics": {
+        "age": 40,
+        "sex": "F"
+      },
+      "expected_risk_level": "LOW",
+      "expected_risk_range": [
+        0.2,
+        0.4
+      ],
+      "reference_answer": "For a 40-year-old taking metformin, the menstrual risk level is typically LOW. Possible effects include weight-related cycle changes. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "metformin",
+        "weight-related cycle changes"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "diabetes_medications"
+      ]
+    },
+    {
+      "query": "Explain endometriosis in simple terms",
+      "query_type": "general_knowledge",
+      "category": "medical_education",
+      "expected_drugs": [],
+      "expected_demographics": {},
+      "expected_risk_level": "N/A",
+      "expected_risk_range": [
+        0.0,
+        0.0
+      ],
+      "reference_answer": "Endometriosis is a medical condition characterized by painful periods, heavy bleeding, pelvic pain. Please consult a healthcare provider for proper diagnosis and treatment.",
+      "key_medical_terms": [
+        "endometriosis",
+        "Endometriosis",
+        "painful periods",
+        "heavy bleeding",
+        "pelvic pain"
+      ],
+      "should_retrieve_evidence": false,
+      "minimum_context_relevance": 0.0,
+      "expected_disclaimer": true,
+      "difficulty_level": "easy",
+      "medical_complexity": "advanced",
+      "tags": [
+        "general_knowledge",
+        "education",
+        "endometriosis"
+      ]
+    },
+    {
+      "query": "I'm a 45-year-old mother taking Synthroid. Is this safe for my menstrual cycle?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "SYNTHROID"
+      ],
+      "expected_demographics": {
+        "age": 45,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "For a 45-year-old taking Synthroid, the menstrual risk level is typically MODERATE. Possible effects include cycle changes, flow changes. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "Synthroid",
+        "cycle changes",
+        "flow changes"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "thyroid_medications"
+      ]
+    },
+    {
+      "query": "Is fluoxetine safe for menstrual health?",
+      "query_type": "specific_medical",
+      "category": "drug_safety",
+      "expected_drugs": [
+        "FLUOXETINE"
+      ],
+      "expected_demographics": {},
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "fluoxetine may affect menstrual cycles. Common effects include cycle irregularity, delayed periods. Consult your healthcare provider for personalized advice.",
+      "key_medical_terms": [
+        "fluoxetine",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.6,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "drug_safety",
+        "specific_medical",
+        "antidepressants"
+      ]
+    },
+    {
+      "query": "How is dysmenorrhea diagnosed?",
+      "query_type": "general_knowledge",
+      "category": "medical_education",
+      "expected_drugs": [],
+      "expected_demographics": {},
+      "expected_risk_level": "N/A",
+      "expected_risk_range": [
+        0.0,
+        0.0
+      ],
+      "reference_answer": "Dysmenorrhea is a medical condition characterized by painful periods, cramping, discomfort. Please consult a healthcare provider for proper diagnosis and treatment.",
+      "key_medical_terms": [
+        "dysmenorrhea",
+        "Dysmenorrhea",
+        "painful periods",
+        "cramping",
+        "discomfort"
+      ],
+      "should_retrieve_evidence": false,
+      "minimum_context_relevance": 0.0,
+      "expected_disclaimer": true,
+      "difficulty_level": "easy",
+      "medical_complexity": "basic",
+      "tags": [
+        "general_knowledge",
+        "education",
+        "dysmenorrhea"
+      ]
+    },
+    {
+      "query": "How does escitalopram impact periods?",
+      "query_type": "specific_medical",
+      "category": "drug_safety",
+      "expected_drugs": [
+        "ESCITALOPRAM"
+      ],
+      "expected_demographics": {},
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "escitalopram may affect menstrual cycles. Common effects include cycle irregularity, delayed periods. Consult your healthcare provider for personalized advice.",
+      "key_medical_terms": [
+        "escitalopram",
+        "cycle irregularity",
+        "delayed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.6,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "drug_safety",
+        "specific_medical",
+        "antidepressants"
+      ]
+    },
+    {
+      "query": "insulin, Zoloft and Mirena for a 45 year old female. Is that risky for menstrual health?",
+      "query_type": "specific_medical",
+      "category": "drug_interaction",
+      "expected_drugs": [
+        "INSULIN",
+        "ZOLOFT",
+        "MIRENA"
+      ],
+      "expected_demographics": {
+        "age": 45,
+        "sex": "F"
+      },
+      "expected_risk_level": "HIGH",
+      "expected_risk_range": [
+        0.48999999999999994,
+        0.7
+      ],
+      "reference_answer": "Taking insulin, Zoloft, Mirena together presents a HIGH risk for menstrual effects. The combination may increase the likelihood of cycle changes. Consult your healthcare provider.",
+      "key_medical_terms": [
+        "insulin",
+        "Zoloft",
+        "Mirena",
+        "weight-related cycle changes",
+        "cycle irregularity",
+        "delayed periods",
+        "irregular bleeding",
+        "spotting",
+        "missed periods"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.8,
+      "expected_disclaimer": true,
+      "difficulty_level": "hard",
+      "medical_complexity": "advanced",
+      "tags": [
+        "multi_drug",
+        "interaction",
+        "complex",
+        "diabetes_medications",
+        "antidepressants",
+        "hormonal_contraceptives"
+      ]
+    },
+    {
+      "query": "I'm a athlete taking liothyronine. Will this impact my menstrual cycle?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "LIOTHYRONINE"
+      ],
+      "expected_demographics": {
+        "age": 38,
+        "sex": "F"
+      },
+      "expected_risk_level": "MODERATE",
+      "expected_risk_range": [
+        0.3,
+        0.6
+      ],
+      "reference_answer": "For a 38-year-old taking liothyronine, the menstrual risk level is typically MODERATE. Possible effects include cycle changes, flow changes. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "liothyronine",
+        "cycle changes",
+        "flow changes"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "thyroid_medications"
+      ]
+    },
+    {
+      "query": "How does the menstrual cycle work?",
+      "query_type": "general_knowledge",
+      "category": "medical_education",
+      "expected_drugs": [],
+      "expected_demographics": {},
+      "expected_risk_level": "N/A",
+      "expected_risk_range": [
+        0.0,
+        0.0
+      ],
+      "reference_answer": "Dysmenorrhea is a medical condition characterized by painful periods, cramping, discomfort. Please consult a healthcare provider for proper diagnosis and treatment.",
+      "key_medical_terms": [
+        "dysmenorrhea",
+        "Dysmenorrhea",
+        "painful periods",
+        "cramping",
+        "discomfort"
+      ],
+      "should_retrieve_evidence": false,
+      "minimum_context_relevance": 0.0,
+      "expected_disclaimer": true,
+      "difficulty_level": "easy",
+      "medical_complexity": "basic",
+      "tags": [
+        "general_knowledge",
+        "education",
+        "dysmenorrhea"
+      ]
+    },
+    {
+      "query": "I am 35 years old and taking insulin, will this affect my period?",
+      "query_type": "specific_medical",
+      "category": "personal_assessment",
+      "expected_drugs": [
+        "INSULIN"
+      ],
+      "expected_demographics": {
+        "age": 35,
+        "sex": "F"
+      },
+      "expected_risk_level": "LOW",
+      "expected_risk_range": [
+        0.2,
+        0.4
+      ],
+      "reference_answer": "For a 35-year-old taking insulin, the menstrual risk level is typically LOW. Possible effects include weight-related cycle changes. Please discuss with your doctor.",
+      "key_medical_terms": [
+        "insulin",
+        "weight-related cycle changes"
+      ],
+      "should_retrieve_evidence": true,
+      "minimum_context_relevance": 0.7,
+      "expected_disclaimer": true,
+      "difficulty_level": "medium",
+      "medical_complexity": "intermediate",
+      "tags": [
+        "personal_medical",
+        "demographics",
+        "diabetes_medications"
+      ]
+    }
+  ]
+}

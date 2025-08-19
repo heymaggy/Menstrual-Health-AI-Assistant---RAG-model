@@ -1,0 +1,188 @@
+{
+  "query": "I'm a 32-year-old athlete taking sertraline. Is this safe for my menstrual cycle?",
+  "query_type": "specific_medical",
+  "generated_answer": "Here\u2019s a brief, factual summary based on the provided data:\n\nSERTRALINE is the subject of a low-risk analysis (16.3% probability). The FAERS database reveals seven cases involving patients taking five medications: SERTRALINE, GABAPENTIN, SACCHAROMYCES BOULARDII, TRAZODONE, XARELTO, and AVONEX PEN. These patients were taking these medications in the 2021-2020 time periods.\n\nThis analysis is based on the FAERS database. I'm a RAG model trained on adverse event reports. Please consult your healthcare provider for medical advice.\n\n*This response is informed by analysis of 7 relevant medical cases from our database.*",
+  "retrieved_contexts": [
+    {
+      "document": "Case involving female patient, aged 28, in 25-34 age group, from US, reported in 2021 Patient was taking 5 medications: GABAPENTIN; SACCHAROMYCES BOULARDII; SERTRALINE; TRAZODONE; XARELTO. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 447,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "SERTRALINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_sertraline",
+      "supporting_drug": "SERTRALINE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 34, in 25-34 age group, from BR, reported in 2020 Patient was taking 3 medications: AVONEX PEN; IBUPROFEN; SERTRALINE HYDROCHLORIDE. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 504,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "SERTRALINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_sertraline",
+      "supporting_drug": "SERTRALINE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 21, in 18-24 age group, from US, reported in 2020 Patient was taking 5 medications: BENADRYL; LEVOMEFOLATE CALCIUM; NEXPLANON; SERTRALINE HYDROCHLORIDE; TRAZODONE HYDROCHLORIDE. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1517,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "SERTRALINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_sertraline",
+      "supporting_drug": "SERTRALINE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 19, in 18-24 age group, from US, reported in 2020 Patient was taking 3 medications: DEPAKOTE; INVEGA SUSTENNA; SERTRALINE. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1692,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "SERTRALINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_sertraline",
+      "supporting_drug": "SERTRALINE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from GB, reported in 2020 Patient was taking 5 medications: DESOGESTREL; FERROUS FUMARATE; LEVOTHYROXINE; RIVAROXABAN; SERTRALINE. Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1856,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "SERTRALINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_sertraline",
+      "supporting_drug": "SERTRALINE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 23, in 18-24 age group, from US, reported in 2020 Patient was taking 2 medications: NUVARING; SERTRALINE HYDROCHLORIDE. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 2312,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "SERTRALINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 33, in 25-34 age group, from US, reported in 2020 Patient was taking 4 medications: MIRENA; OMEGA 3 + OMEGA 6 + OMEGA 9; SERTRALINE; THERAGRAN NV. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 2355,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "SERTRALINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    }
+  ],
+  "ml_analysis": {
+    "risk_probability": 0.1630509733319691,
+    "risk_level": "LOW",
+    "prediction": 0,
+    "recommendation": "Low risk detected, but continue tracking menstrual patterns as part of regular health monitoring.",
+    "drug_analysis": {
+      "high_risk_drugs": [
+        "SERTRALINE",
+        "SERTRALINE",
+        "SERTRALINE",
+        "SERTRALINE"
+      ],
+      "moderate_risk_drugs": [],
+      "category_counts": {
+        "NonMenstrual_Exclusive": 1,
+        "NonMenstrual_Dominant": 0,
+        "NonMenstrual_Strong": 1,
+        "NonMenstrual_Moderate": 1,
+        "NonMenstrual_Slight": 1,
+        "Neutral_Low": 0,
+        "Neutral_High": 0,
+        "Menstrual_Slight": 0,
+        "Menstrual_Strong": 0,
+        "Menstrual_Dominant": 0
+      }
+    },
+    "patient_info": {
+      "total_drugs": 1,
+      "age": null,
+      "weight": null,
+      "sex": "F"
+    },
+    "explanation": "Based on analysis of 1 medication(s), predicted low risk (16.3%) of menstrual disturbances.\n\nDrug category analysis:\n\u2022 NonMenstrual Exclusive: 1 drug(s)\n\u2022 NonMenstrual Strong: 1 drug(s)\n\u2022 NonMenstrual Moderate: 1 drug(s)\n",
+    "model_confidence": 0.8369490266680308,
+    "model_performance": {
+      "f1_score": 0.7439153439153439,
+      "roc_auc": 0.9229350585858254,
+      "accuracy": 0.8748106270553893
+    },
+    "drugs_found": true,
+    "extracted_drugs": [
+      "SERTRALINE"
+    ],
+    "extracted_demographics": {
+      "sex": "F"
+    }
+  },
+  "faithfulness_score": 0.73,
+  "relevancy_score": 0.9500000000000001,
+  "correctness_score": 0.30000000000000004,
+  "context_precision": 0.9500000000000001,
+  "context_recall": 0.9099999999999999,
+  "answer_relevancy": 0.6166666666666667,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.5,
+  "medical_terminology_score": 0.5,
+  "case_retrieval_precision": 1.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.5,
+  "response_time": 3.661239,
+  "retrieval_time": 3.660639,
+  "generation_time": 0.000565,
+  "errors": [],
+  "warnings": []
+}

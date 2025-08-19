@@ -1,0 +1,252 @@
+{
+  "query": "I take Armour thyroid and glipizide. How do these interact with my cycle?",
+  "query_type": "specific_medical",
+  "generated_answer": "Here\u2019s a concise summary based on the provided data:\n\nARMOUR THYROID and GLIPIZIDE were analyzed in 10 cases. The risk assessment indicates a LOW probability of adverse events (13.6% likelihood). These cases included medications listed as ARMOUR THYROID, GLIPIZIDE, and other medications.  The data originates from the FAERS database. This analysis is based on adverse event reports. Please consult your healthcare provider for medical advice.\n\n*This response is informed by analysis of 10 relevant medical cases from our database.*",
+  "retrieved_contexts": [
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2022 Patient was taking 5 medications: ARMOUR THYROID; CYMBALTA; IMIPRAMINE; SYNTHROID; XYREM. Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 155,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ARMOUR THYROID",
+        "THYROID"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 20,
+      "final_score": 20.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_armour thyroid",
+      "supporting_drug": "ARMOUR THYROID",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2023 Patient was taking 19 medications including: ADVIL COLD AND SINUS; ARMOUR THYROID; CLEAR EYES MAXIMUM REDNESS RELIEF (and 16 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 606,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ARMOUR THYROID",
+        "THYROID"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 20,
+      "final_score": 20.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_armour thyroid",
+      "supporting_drug": "ARMOUR THYROID",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2022 Patient was taking 12 medications including: ADVIL /00109201/; ARMOUR THYROID; ATENOLOL (and 9 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 853,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ARMOUR THYROID",
+        "THYROID"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 20,
+      "final_score": 20.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_armour thyroid",
+      "supporting_drug": "ARMOUR THYROID",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 39, in 35-44 age group, from US, reported in 2020 Patient was taking 4 medications: ARMOUR THYROID; LIOTHYRONINE; SYNTHROID; TECFIDERA. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1662,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ARMOUR THYROID",
+        "THYROID"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 20,
+      "final_score": 20.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_armour thyroid",
+      "supporting_drug": "ARMOUR THYROID",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 35, in 35-44 age group, from US, reported in 2020 Patient was taking 7 medications including: ADDERALL; ARMOUR THYROID; DAYSEE (and 4 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 2286,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ARMOUR THYROID",
+        "THYROID"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 20,
+      "final_score": 20.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_armour thyroid",
+      "supporting_drug": "ARMOUR THYROID",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 83, in 55+ age group, from US, reported in 2020 Patient was taking 7 medications including: GLIPIZIDE; INSULIN; LEVOTHYROXINE (and 4 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 300,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "GLIPIZIDE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_glipizide",
+      "supporting_drug": "GLIPIZIDE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 44, in 35-44 age group, from US, reported in 2020 Patient was taking 7 medications including: GEMFIBROZIL; GLIPIZIDE; METFORMIN (and 4 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1084,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "GLIPIZIDE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_glipizide",
+      "supporting_drug": "GLIPIZIDE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 68, in 55+ age group, from US, reported in 2020 Patient was taking 5 medications: FISH OIL; GLIPIZIDE; IMBRUVICA; LEVOTHYROXINE SODIUM; ROSUVASTATIN CALCIUM. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 3425,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "GLIPIZIDE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_glipizide",
+      "supporting_drug": "GLIPIZIDE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 18, in 18-24 age group, from US, reported in 2020 Patient was taking 4 medications: BASAGLAR; GLIPIZIDE; PLAN B ONE STEP; TRI LOESTRIN. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 8590,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "GLIPIZIDE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_glipizide",
+      "supporting_drug": "GLIPIZIDE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 51, in 45-54 age group, from US, reported in 2021 Patient was taking 2 medications: GLIPIZIDE NON ABBVIE; LUPRON DEPOT. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 11240,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "GLIPIZIDE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_glipizide",
+      "supporting_drug": "GLIPIZIDE",
+      "relevance_score": 1.15
+    }
+  ],
+  "ml_analysis": {
+    "risk_probability": 0.13629000558932047,
+    "risk_level": "LOW",
+    "prediction": 0,
+    "recommendation": "Low risk detected, but continue tracking menstrual patterns as part of regular health monitoring.",
+    "drug_analysis": {
+      "high_risk_drugs": [
+        "ARMOUR THYROID",
+        "GLIPIZIDE",
+        "GLIPIZIDE",
+        "ARMOUR THYROID",
+        "GLIPIZIDE",
+        "ARMOUR THYROID",
+        "GLIPIZIDE"
+      ],
+      "moderate_risk_drugs": [
+        "ARMOUR THYROID"
+      ],
+      "category_counts": {
+        "NonMenstrual_Exclusive": 2,
+        "NonMenstrual_Dominant": 1,
+        "NonMenstrual_Strong": 2,
+        "NonMenstrual_Moderate": 0,
+        "NonMenstrual_Slight": 0,
+        "Neutral_Low": 1,
+        "Neutral_High": 0,
+        "Menstrual_Slight": 0,
+        "Menstrual_Strong": 0,
+        "Menstrual_Dominant": 2
+      }
+    },
+    "patient_info": {
+      "total_drugs": 2,
+      "age": null,
+      "weight": null,
+      "sex": "F"
+    },
+    "explanation": "Based on analysis of 2 medication(s), predicted low risk (13.6%) of menstrual disturbances.\n\nDrug category analysis:\n\u2022 NonMenstrual Exclusive: 2 drug(s)\n\u2022 NonMenstrual Strong: 2 drug(s)\n\u2022 Menstrual Dominant: 2 drug(s)\n",
+    "model_confidence": 0.8637099944106795,
+    "model_performance": {
+      "f1_score": 0.7439153439153439,
+      "roc_auc": 0.9229350585858254,
+      "accuracy": 0.8748106270553893
+    },
+    "drugs_found": true,
+    "extracted_drugs": [
+      "ARMOUR THYROID",
+      "GLIPIZIDE"
+    ],
+    "extracted_demographics": {
+      "sex": "F"
+    }
+  },
+  "faithfulness_score": 0.29702970297029707,
+  "relevancy_score": 0.9499999999999998,
+  "correctness_score": 0.3166666666666667,
+  "context_precision": 0.9499999999999998,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.4,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.5,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 1.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.5,
+  "response_time": 6.362832,
+  "retrieval_time": 6.361864,
+  "generation_time": 0.000936,
+  "errors": [],
+  "warnings": []
+}

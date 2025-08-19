@@ -1,0 +1,40 @@
+{
+  "query": "What are the symptoms of endometriosis?",
+  "query_type": "general_knowledge",
+  "generated_answer": "Okay, here\u2019s a concise explanation of the symptoms of endometriosis, suitable for a general audience:\n\nEndometriosis is a condition where tissue similar to the lining of the uterus (endometrium) grows outside of it. This tissue can sometimes implant in other areas of the pelvic floor, such as the ovaries, bladder, or bowels.  Because of this, endometriosis can cause a variety of symptoms.  Here are some of the most common:\n\n* **Pain:** This is the most frequently reported symptom. It can be caused by the endometriosis tissue itself, or by the pressure of the tissue on nearby organs. It can be worse during your period, but can also occur at other times.\n* **Pelvic Pain:**  You might experience pain in your lower abdomen, back, or groin.\n* **Dysmenorrhea:** Painful periods, often described as more intense.\n* **Infertility:**  Endometriosis can sometimes interfere with conception.\n* **Other Symptoms:**  Some women experience bloating, fatigue, constipation, bladder problems, or mood changes.\n\n**Important Note:**  Symptoms can vary greatly from person to person, and some women don't experience any symptoms at all.\n\n**Please consult a healthcare provider for personalized medical advice.**\n\n---\n\n**Disclaimer:** *I am an AI Chatbot and not a medical professional. This information is for general knowledge and informational purposes only, and does not constitute medical advice. It is essential to consult with a qualified healthcare professional for any health concerns or before making any decisions related to your health or treatment.*\n\nDo you want me to elaborate on any specific aspect of this, such as the types of pain, or potential causes?",
+  "retrieved_contexts": [],
+  "ml_analysis": {
+    "risk_probability": 0.0,
+    "risk_level": "UNKNOWN",
+    "prediction": 0,
+    "recommendation": "No medications detected in query. Please specify medications for risk assessment.",
+    "drug_analysis": {
+      "high_risk_drugs": [],
+      "moderate_risk_drugs": [],
+      "category_counts": {}
+    },
+    "patient_info": {
+      "total_drugs": 0
+    },
+    "explanation": "Unable to assess risk - no medications identified in your question.",
+    "model_confidence": 0.0,
+    "drugs_found": false
+  },
+  "faithfulness_score": 0.0,
+  "relevancy_score": 0.0,
+  "correctness_score": 0.7538461538461538,
+  "context_precision": 0.0,
+  "context_recall": 0.0,
+  "answer_relevancy": 1.0,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.0,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 0.2,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.0,
+  "response_time": 3.109603,
+  "retrieval_time": 3.108459,
+  "generation_time": 0.001101,
+  "errors": [],
+  "warnings": []
+}

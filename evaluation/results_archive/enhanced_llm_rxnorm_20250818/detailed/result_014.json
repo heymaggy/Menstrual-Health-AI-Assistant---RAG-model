@@ -1,0 +1,40 @@
+{
+  "query": "Tell me about menorrhagia",
+  "query_type": "general_knowledge",
+  "generated_answer": "Okay, here\u2019s a concise explanation of menorrhagia:\n\n**Menorrhagia** is a condition where you bleed excessively during your period. It\u2019s essentially a heavier and longer period than usual.  It\u2019s often caused by issues with your blood vessels in the uterus.\n\n**Here\u2019s a breakdown:**\n\n* **What\u2019s happening:**  The blood vessels in your uterus become inflamed or leaky, causing more blood to flow through them.\n* **Causes:** There are many possible reasons, including:\n    * **Structural problems:**  Problems with the uterus itself (like a fibroid or polyps)\n    * **Hormonal imbalances:**  Too much or too little estrogen and progesterone can play a role.\n    * **Lifestyle factors:**  Certain medications, obesity, smoking, and excessive caffeine can contribute.\n* **Symptoms:** Bleeding can be heavier than usual, last longer, and might be accompanied by other symptoms like pain, cramping, or spotting between periods.\n\n**Important Note:** Menorrhagia can be a serious condition that needs to be diagnosed and treated.\n\n**Please consult a healthcare provider for personalized medical advice.**\n\n---\n\n**Disclaimer:** *I am an AI Chatbot and not a medical professional. This information is for general knowledge and informational purposes only, and does not constitute medical advice. It is essential to consult with a qualified healthcare professional for any health concerns or before making any decisions related to your health or treatment.*\n\nWould you like me to elaborate on any specific aspect of menorrhagia, such as potential causes or treatment options?",
+  "retrieved_contexts": [],
+  "ml_analysis": {
+    "risk_probability": 0.0,
+    "risk_level": "UNKNOWN",
+    "prediction": 0,
+    "recommendation": "No medications detected in query. Please specify medications for risk assessment.",
+    "drug_analysis": {
+      "high_risk_drugs": [],
+      "moderate_risk_drugs": [],
+      "category_counts": {}
+    },
+    "patient_info": {
+      "total_drugs": 0
+    },
+    "explanation": "Unable to assess risk - no medications identified in your question.",
+    "model_confidence": 0.0,
+    "drugs_found": false
+  },
+  "faithfulness_score": 0.0,
+  "relevancy_score": 0.0,
+  "correctness_score": 0.7666666666666666,
+  "context_precision": 0.0,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.6066666666666667,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.0,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 0.2,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.0,
+  "response_time": 3.009272,
+  "retrieval_time": 3.008218,
+  "generation_time": 0.001006,
+  "errors": [],
+  "warnings": []
+}

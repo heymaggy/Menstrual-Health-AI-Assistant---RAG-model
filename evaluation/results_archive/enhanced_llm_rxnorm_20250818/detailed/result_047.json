@@ -1,0 +1,40 @@
+{
+  "query": "How does the menstrual cycle work?",
+  "query_type": "general_knowledge",
+  "generated_answer": "Okay, here\u2019s a concise explanation of the menstrual cycle:\n\nThe menstrual cycle is a natural process that happens in a woman\u2019s body roughly every 28 days (though it can vary). It\u2019s all about preparing your body for a possible pregnancy. Here\u2019s a simplified breakdown:\n\n1. **Menstrual Phase (about 7-14 days):** This is when you have your period \u2013 that\u2019s the shedding of the uterine lining, which causes bleeding. This phase is primarily about preparing your body for ovulation (the release of an egg).\n\n2. **Follicular Phase (around 12-14 days):** After the period, your ovaries start producing eggs. Your body starts preparing a follicle to hold the egg.\n\n3. **Ovulation (around day 14):**  The follicle releases the egg. This is when you ovulate \u2013 it\u2019s the release of an egg into the fallopian tube.\n\n4. **Luteal Phase (about 14-28 days):** After ovulation, the follicle transforms into a body called the corpus luteum, which produces hormones like estrogen. These hormones prepare the uterine lining to support a pregnancy if it happens. If pregnancy doesn't occur, the corpus luteum shrinks, and the hormone estrogen drops.\n\n**In short, it\u2019s a cycle of preparation, release, and then a return to preparation for the next cycle.**\n\nPlease consult a healthcare provider for personalized medical advice. \n\n---\n\n**Disclaimer:** *I am an AI Chatbot and not a medical professional. This information is for general knowledge and informational purposes only, and does not constitute medical advice. It is essential to consult with a qualified healthcare professional for any health concerns or before making any decisions related to your health or treatment.*",
+  "retrieved_contexts": [],
+  "ml_analysis": {
+    "risk_probability": 0.0,
+    "risk_level": "UNKNOWN",
+    "prediction": 0,
+    "recommendation": "No medications detected in query. Please specify medications for risk assessment.",
+    "drug_analysis": {
+      "high_risk_drugs": [],
+      "moderate_risk_drugs": [],
+      "category_counts": {}
+    },
+    "patient_info": {
+      "total_drugs": 0
+    },
+    "explanation": "Unable to assess risk - no medications identified in your question.",
+    "model_confidence": 0.0,
+    "drugs_found": false
+  },
+  "faithfulness_score": 0.0,
+  "relevancy_score": 0.0,
+  "correctness_score": 0.05325443786982249,
+  "context_precision": 0.0,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.6666666666666666,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.0,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 0.2,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.0,
+  "response_time": 4.893402,
+  "retrieval_time": 4.892603,
+  "generation_time": 0.000772,
+  "errors": [],
+  "warnings": []
+}

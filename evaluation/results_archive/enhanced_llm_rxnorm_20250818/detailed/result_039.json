@@ -1,0 +1,213 @@
+{
+  "query": "As a 22-year-old taking Armour thyroid, what menstrual changes should I expect?",
+  "query_type": "specific_medical",
+  "generated_answer": "Here\u2019s a concise summary of the ARMOUR THYROID data:\n\nARMOUR THYROID is the subject of a low-risk medication analysis. Eight relevant cases have been identified, involving female patients from the United States. These patients were taking five medications, including ARMOUR THYROID, CYMBALTA, IMIPRAMINE, SYNTHROID, and XYREM.\n\nThis analysis is based on the FAERS database. I\u2019m a RAG model trained on adverse event reports. Please consult your healthcare provider for medical advice.\n\n*This response is informed by analysis of 8 relevant medical cases from our database.*",
+  "retrieved_contexts": [
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2022 Patient was taking 5 medications: ARMOUR THYROID; CYMBALTA; IMIPRAMINE; SYNTHROID; XYREM. Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 155,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ARMOUR THYROID",
+        "THYROID"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 20,
+      "final_score": 20.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_armour thyroid",
+      "supporting_drug": "ARMOUR THYROID",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2023 Patient was taking 19 medications including: ADVIL COLD AND SINUS; ARMOUR THYROID; CLEAR EYES MAXIMUM REDNESS RELIEF (and 16 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 606,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ARMOUR THYROID",
+        "THYROID"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 20,
+      "final_score": 20.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_armour thyroid",
+      "supporting_drug": "ARMOUR THYROID",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2022 Patient was taking 12 medications including: ADVIL /00109201/; ARMOUR THYROID; ATENOLOL (and 9 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 853,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ARMOUR THYROID",
+        "THYROID"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 20,
+      "final_score": 20.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_armour thyroid",
+      "supporting_drug": "ARMOUR THYROID",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 39, in 35-44 age group, from US, reported in 2020 Patient was taking 4 medications: ARMOUR THYROID; LIOTHYRONINE; SYNTHROID; TECFIDERA. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1662,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ARMOUR THYROID",
+        "THYROID"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 20,
+      "final_score": 20.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_armour thyroid",
+      "supporting_drug": "ARMOUR THYROID",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 35, in 35-44 age group, from US, reported in 2020 Patient was taking 7 medications including: ADDERALL; ARMOUR THYROID; DAYSEE (and 4 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 2286,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ARMOUR THYROID",
+        "THYROID"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 20,
+      "final_score": 20.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_armour thyroid",
+      "supporting_drug": "ARMOUR THYROID",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 47, in 45-54 age group, from COUNTRY NOT SPECIFIED, reported in 2020 Patient was taking 3 medications: ARMOUR THYROID; COSENTYX; PROGESTERONE. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 2515,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ARMOUR THYROID",
+        "THYROID"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 20,
+      "final_score": 20.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 47, in 45-54 age group, from US, reported in 2020 Patient was taking 7 medications including: ARMOUR THYROID; CETRIZINE; MELOXICAM (and 4 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 2668,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ARMOUR THYROID",
+        "THYROID"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 20,
+      "final_score": 20.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2020 Patient was taking 6 medications including: AMITRIPTYLINE; ARMOUR THYROID; KORLYM (and 3 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 2682,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ARMOUR THYROID",
+        "THYROID"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 20,
+      "final_score": 20.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    }
+  ],
+  "ml_analysis": {
+    "risk_probability": 0.23075243220923025,
+    "risk_level": "LOW",
+    "prediction": 0,
+    "recommendation": "Low risk detected, but continue tracking menstrual patterns as part of regular health monitoring.",
+    "drug_analysis": {
+      "high_risk_drugs": [
+        "ARMOUR THYROID",
+        "ARMOUR THYROID",
+        "ARMOUR THYROID"
+      ],
+      "moderate_risk_drugs": [
+        "ARMOUR THYROID"
+      ],
+      "category_counts": {
+        "NonMenstrual_Exclusive": 1,
+        "NonMenstrual_Dominant": 0,
+        "NonMenstrual_Strong": 1,
+        "NonMenstrual_Moderate": 0,
+        "NonMenstrual_Slight": 0,
+        "Neutral_Low": 1,
+        "Neutral_High": 0,
+        "Menstrual_Slight": 0,
+        "Menstrual_Strong": 0,
+        "Menstrual_Dominant": 1
+      }
+    },
+    "patient_info": {
+      "total_drugs": 1,
+      "age": null,
+      "weight": null,
+      "sex": "F"
+    },
+    "explanation": "Based on analysis of 1 medication(s), predicted low risk (23.1%) of menstrual disturbances.\n\nDrug category analysis:\n\u2022 NonMenstrual Exclusive: 1 drug(s)\n\u2022 NonMenstrual Strong: 1 drug(s)\n\u2022 Neutral Low: 1 drug(s)\n",
+    "model_confidence": 0.7692475677907697,
+    "model_performance": {
+      "f1_score": 0.7439153439153439,
+      "roc_auc": 0.9229350585858254,
+      "accuracy": 0.8748106270553893
+    },
+    "drugs_found": true,
+    "extracted_drugs": [
+      "ARMOUR THYROID"
+    ],
+    "extracted_demographics": {
+      "sex": "F"
+    }
+  },
+  "faithfulness_score": 0.3292181069958848,
+  "relevancy_score": 0.95,
+  "correctness_score": 0.29600000000000004,
+  "context_precision": 0.95,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.31666666666666665,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.5,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 1.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.5,
+  "response_time": 4.871298,
+  "retrieval_time": 4.870377,
+  "generation_time": 0.000889,
+  "errors": [],
+  "warnings": []
+}

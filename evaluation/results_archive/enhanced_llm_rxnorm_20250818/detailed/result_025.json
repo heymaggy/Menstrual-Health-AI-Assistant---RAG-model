@@ -1,0 +1,40 @@
+{
+  "query": "Explain dysmenorrhea in simple terms",
+  "query_type": "general_knowledge",
+  "generated_answer": "Okay, here\u2019s a clear and concise explanation of dysmenorrhea:\n\n**Dysmenorrhea simply means \u201cpainful menstruation.\u201d** It\u2019s the pain that women experience during their menstrual cycle.\n\n**Here\u2019s a breakdown:**\n\n*   **What causes it?** Dysmenorrhea is often caused by prostaglandins \u2013 hormone-like substances released by the uterus during menstruation. These prostaglandins cause the uterine muscles to contract, leading to cramps, bloating, and pain.\n*   **How does it feel?** It can vary greatly from mild to severe. Some women experience a dull ache, while others have sharp, intense pain.\n*   **Who is affected?** It\u2019s more common in women who have heavier periods or who are prone to migraines. It can also be worsened by certain foods or activities.\n\n**Please consult a healthcare provider for personalized medical advice.**\n\n---\n\nWould you like me to elaborate on any specific aspect of dysmenorrhea, such as potential treatments or risk factors?",
+  "retrieved_contexts": [],
+  "ml_analysis": {
+    "risk_probability": 0.0,
+    "risk_level": "UNKNOWN",
+    "prediction": 0,
+    "recommendation": "No medications detected in query. Please specify medications for risk assessment.",
+    "drug_analysis": {
+      "high_risk_drugs": [],
+      "moderate_risk_drugs": [],
+      "category_counts": {}
+    },
+    "patient_info": {
+      "total_drugs": 0
+    },
+    "explanation": "Unable to assess risk - no medications identified in your question.",
+    "model_confidence": 0.0,
+    "drugs_found": false
+  },
+  "faithfulness_score": 0.0,
+  "relevancy_score": 0.0,
+  "correctness_score": 0.2807272727272727,
+  "context_precision": 0.0,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.565,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.0,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 0.2,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.0,
+  "response_time": 1.984237,
+  "retrieval_time": 1.983597,
+  "generation_time": 0.000586,
+  "errors": [],
+  "warnings": []
+}

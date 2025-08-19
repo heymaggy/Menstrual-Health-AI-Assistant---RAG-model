@@ -1,0 +1,142 @@
+{
+  "query": "Are there menstrual side effects from paroxetine?",
+  "query_type": "specific_medical",
+  "generated_answer": "Here\u2019s a concise factual summary based on the provided data:\n\nPAROXETINE is the subject of a low-risk analysis. Four cases involving female patients aged 43-44 have been identified, with each patient taking seven medications including PAROXETINE and four other medications. These cases involve a range of age groups and locations, including the United States.\n\nThis analysis is based on the FAERS database. I'm a RAG model trained on adverse event reports. Please consult your healthcare provider for medical advice.\n\n*This response is informed by analysis of 4 relevant medical cases from our database.*",
+  "retrieved_contexts": [
+    {
+      "document": "Case involving female patient, aged 43, in 35-44 age group, from US, reported in 2020 Patient was taking 7 medications including: HALOPERIDOL; NORCO; PAROXETINE (and 4 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 872,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PAROXETINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_paroxetine",
+      "supporting_drug": "PAROXETINE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 42, in 35-44 age group, from CA, reported in 2020 Patient was taking 4 medications: IRON; LEVOTHYROXINE; PAROXETINE; SYNTHROID. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1254,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PAROXETINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_paroxetine",
+      "supporting_drug": "PAROXETINE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 33, in 25-34 age group, from US, reported in 2020 Patient was taking 3 medications: PAROXETINE; PLAN B ONE STEP; UNSPECIFIED INHALER. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 2016,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PAROXETINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_paroxetine",
+      "supporting_drug": "PAROXETINE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 27, in 25-34 age group, from AT, reported in 2020 Patient was taking 4 medications: PAROXETINE; RISPERIDON; SERTRALINE; VALPROIC ACID. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 4605,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "PAROXETINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_paroxetine",
+      "supporting_drug": "PAROXETINE",
+      "relevance_score": 1.15
+    }
+  ],
+  "ml_analysis": {
+    "risk_probability": 0.05284727541848116,
+    "risk_level": "LOW",
+    "prediction": 0,
+    "recommendation": "Low risk detected, but continue tracking menstrual patterns as part of regular health monitoring.",
+    "drug_analysis": {
+      "high_risk_drugs": [
+        "PAROXETINE",
+        "PAROXETINE",
+        "PAROXETINE",
+        "PAROXETINE",
+        "PAROXETINE"
+      ],
+      "moderate_risk_drugs": [
+        "PAROXETINE"
+      ],
+      "category_counts": {
+        "NonMenstrual_Exclusive": 1,
+        "NonMenstrual_Dominant": 1,
+        "NonMenstrual_Strong": 1,
+        "NonMenstrual_Moderate": 0,
+        "NonMenstrual_Slight": 1,
+        "Neutral_Low": 1,
+        "Neutral_High": 0,
+        "Menstrual_Slight": 0,
+        "Menstrual_Strong": 0,
+        "Menstrual_Dominant": 1
+      }
+    },
+    "patient_info": {
+      "total_drugs": 1,
+      "age": null,
+      "weight": null,
+      "sex": "F"
+    },
+    "explanation": "Based on analysis of 1 medication(s), predicted low risk (5.3%) of menstrual disturbances.\n\nDrug category analysis:\n\u2022 NonMenstrual Exclusive: 1 drug(s)\n\u2022 NonMenstrual Dominant: 1 drug(s)\n\u2022 NonMenstrual Strong: 1 drug(s)\n",
+    "model_confidence": 0.9471527245815189,
+    "model_performance": {
+      "f1_score": 0.7439153439153439,
+      "roc_auc": 0.9229350585858254,
+      "accuracy": 0.8748106270553893
+    },
+    "drugs_found": true,
+    "extracted_drugs": [
+      "PAROXETINE"
+    ],
+    "extracted_demographics": {
+      "sex": "F"
+    }
+  },
+  "faithfulness_score": 0.73,
+  "relevancy_score": 0.95,
+  "correctness_score": 0.2210526315789474,
+  "context_precision": 0.95,
+  "context_recall": 0.82,
+  "answer_relevancy": 0.23333333333333334,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.5,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 1.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.5,
+  "response_time": 3.228004,
+  "retrieval_time": 3.227419,
+  "generation_time": 0.000551,
+  "errors": [],
+  "warnings": []
+}

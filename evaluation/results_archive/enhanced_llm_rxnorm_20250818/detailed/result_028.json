@@ -1,0 +1,248 @@
+{
+  "query": "I'm 32 and have been on fluoxetine for 3 months. Should I be concerned about my cycle?",
+  "query_type": "specific_medical",
+  "generated_answer": "Here\u2019s a concise factual summary of the FLUOXETINE data:\n\nThe analysis of 10 FAERS cases related to FLUOXETINE revealed a LOW risk assessment (14.0% probability). These cases involved a range of patient demographics, including female patients aged 58, 53, and 17, and involved the administration of seven medications.  Examples cited include AMLODIPINE, ENBREL, FLUOXETINE, and CAPTOPRIL.\n\nThis analysis is based on the FAERS database. I'm a RAG model trained on adverse event reports. Please consult your healthcare provider for medical advice.\n\n*This response is informed by analysis of 10 relevant medical cases from our database.*",
+  "retrieved_contexts": [
+    {
+      "document": "Case involving female patient, aged 58, in 55+ age group, from BR, reported in 2022 Patient was taking 7 medications including: AMLODIPINE; ENBREL; FLUOXETINE (and 4 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 451,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "FLUOXETINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_fluoxetine",
+      "supporting_drug": "FLUOXETINE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 53, in 45-54 age group, from BR, reported in 2021 Patient was taking 9 medications including: CAPTOPRIL; CIPROFIBRATE; FLUOXETINE (and 6 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 921,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "FLUOXETINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_fluoxetine",
+      "supporting_drug": "FLUOXETINE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 17, in <18 age group, from TR, reported in 2020 Patient was taking 2 medications: ARIPIPRAZOLE; FLUOXETINE. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 930,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "FLUOXETINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_fluoxetine",
+      "supporting_drug": "FLUOXETINE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 18, in 18-24 age group, from NL, reported in 2020 Patient was taking 2 medications: FLUOXETINE; MEFENAMIC ACID. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1329,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "FLUOXETINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_fluoxetine",
+      "supporting_drug": "FLUOXETINE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 29, in 25-34 age group, from US, reported in 2020 Patient was taking 10 medications including: ACETAMINOPHEN; CYCLOBENZAPRINE; FLUOXETINE (and 7 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1693,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "FLUOXETINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_fluoxetine",
+      "supporting_drug": "FLUOXETINE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 32, in 25-34 age group, from US, reported in 2020 Patient was taking 2 medications: FLUOXETINE; PARAGARD T 380A. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 9984,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "FLUOXETINE"
+      ],
+      "matched_demographics": [
+        "age_32"
+      ],
+      "keyword_score": 15,
+      "final_score": 15.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 34, in 25-34 age group, from AU, reported in 2021 Patient was taking 5 medications: FLUOXETINE; METFORMIN; RISPERIDONE; STATIN ULINASTATIN; ZOELY. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 13414,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "FLUOXETINE"
+      ],
+      "matched_demographics": [
+        "age_32"
+      ],
+      "keyword_score": 15,
+      "final_score": 15.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 33, in 25-34 age group, from US, reported in 2021 Patient was taking 3 medications: FLUOXETINE; METHOCARBAMOL; NEXPLANON. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 13461,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "FLUOXETINE"
+      ],
+      "matched_demographics": [
+        "age_32"
+      ],
+      "keyword_score": 15,
+      "final_score": 15.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 31, in 25-34 age group, from ZA, reported in 2022 Patient was taking 6 medications including: BOLDOCYNARA; CLOBAZAM; FLUOXETINE HYDROCHLORIDE (and 3 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 16343,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "FLUOXETINE"
+      ],
+      "matched_demographics": [
+        "age_32"
+      ],
+      "keyword_score": 15,
+      "final_score": 15.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 29, in 25-34 age group, from US, reported in 2022 Patient was taking 4 medications: FLUOXETINE; PANTOPRAZOLE; PLAN B ONE STEP; VYVANSE. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 16641,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "FLUOXETINE"
+      ],
+      "matched_demographics": [
+        "age_32"
+      ],
+      "keyword_score": 15,
+      "final_score": 15.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    }
+  ],
+  "ml_analysis": {
+    "risk_probability": 0.14043618567032878,
+    "risk_level": "LOW",
+    "prediction": 0,
+    "recommendation": "Low risk detected, but continue tracking menstrual patterns as part of regular health monitoring.",
+    "drug_analysis": {
+      "high_risk_drugs": [
+        "FLUOXETINE",
+        "FLUOXETINE",
+        "FLUOXETINE",
+        "FLUOXETINE",
+        "FLUOXETINE"
+      ],
+      "moderate_risk_drugs": [],
+      "category_counts": {
+        "NonMenstrual_Exclusive": 1,
+        "NonMenstrual_Dominant": 1,
+        "NonMenstrual_Strong": 1,
+        "NonMenstrual_Moderate": 1,
+        "NonMenstrual_Slight": 0,
+        "Neutral_Low": 0,
+        "Neutral_High": 0,
+        "Menstrual_Slight": 0,
+        "Menstrual_Strong": 0,
+        "Menstrual_Dominant": 1
+      }
+    },
+    "patient_info": {
+      "total_drugs": 1,
+      "age": 32,
+      "weight": null,
+      "sex": "F"
+    },
+    "explanation": "Based on analysis of 1 medication(s), predicted low risk (14.0%) of menstrual disturbances.\n\nDrug category analysis:\n\u2022 NonMenstrual Exclusive: 1 drug(s)\n\u2022 NonMenstrual Dominant: 1 drug(s)\n\u2022 NonMenstrual Strong: 1 drug(s)\n",
+    "model_confidence": 0.8595638143296712,
+    "model_performance": {
+      "f1_score": 0.7439153439153439,
+      "roc_auc": 0.9229350585858254,
+      "accuracy": 0.8748106270553893
+    },
+    "drugs_found": true,
+    "extracted_drugs": [
+      "FLUOXETINE"
+    ],
+    "extracted_demographics": {
+      "age": 32,
+      "sex": "F"
+    }
+  },
+  "faithfulness_score": 0.5,
+  "relevancy_score": 0.9499999999999998,
+  "correctness_score": 0.30000000000000004,
+  "context_precision": 0.9499999999999998,
+  "context_recall": 1.0,
+  "answer_relevancy": 0.21250000000000002,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.5,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 1.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.55,
+  "response_time": 4.16673,
+  "retrieval_time": 4.166059,
+  "generation_time": 0.000626,
+  "errors": [],
+  "warnings": []
+}

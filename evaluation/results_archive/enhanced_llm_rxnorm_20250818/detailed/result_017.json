@@ -1,0 +1,40 @@
+{
+  "query": "What are the symptoms of PCOS?",
+  "query_type": "general_knowledge",
+  "generated_answer": "Okay, here\u2019s a concise explanation of PCOS symptoms, suitable for a general audience:\n\n**PCOS (Polycystic Ovary Syndrome) can present with a variety of symptoms, and they can differ from woman to woman.**  Here\u2019s a breakdown of common ones:\n\n* **Irregular Periods:** This is often the first sign. Periods can be longer, shorter, heavier, lighter, or skipped altogether.\n* **Excess Hair Growth (Hirsutism):**  This can be on the face, chest, back, or arms.\n* **Acne:** PCOS is linked to increased acne, often more severe than usual.\n* **Skin Tags:** Small, raised growths on the skin are common.\n* **Male-Pattern Alopecia (Hair Loss):** Thinning or loss of hair, particularly on the scalp and face.\n* **Weight Gain or Difficulty Losing Weight:**  Often linked to hormonal imbalances.\n* **Darkening of the Skin:**  Darkening of the skin, especially in the armpits and groin, can occur.\n* **Mood Swings:**  Hormone fluctuations can sometimes affect mood.\n\n**Important Note:**  Symptoms can vary greatly in severity and may not appear for years.\n\n**Please consult a healthcare provider for personalized medical advice.**\n\n---\n\n**Disclaimer:** *I am an AI Chatbot and not a medical professional. This information is for general knowledge and informational purposes only, and does not constitute medical advice. It is essential to consult with a qualified healthcare professional for any health concerns or before making any decisions related to your health or treatment.*\n\nDo you want me to elaborate on any specific symptom or aspect of PCOS?",
+  "retrieved_contexts": [],
+  "ml_analysis": {
+    "risk_probability": 0.0,
+    "risk_level": "UNKNOWN",
+    "prediction": 0,
+    "recommendation": "No medications detected in query. Please specify medications for risk assessment.",
+    "drug_analysis": {
+      "high_risk_drugs": [],
+      "moderate_risk_drugs": [],
+      "category_counts": {}
+    },
+    "patient_info": {
+      "total_drugs": 0
+    },
+    "explanation": "Unable to assess risk - no medications identified in your question.",
+    "model_confidence": 0.0,
+    "drugs_found": false
+  },
+  "faithfulness_score": 0.0,
+  "relevancy_score": 0.0,
+  "correctness_score": 0.528,
+  "context_precision": 0.0,
+  "context_recall": 0.0,
+  "answer_relevancy": 1.0,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.0,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 0.2,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.0,
+  "response_time": 3.149809,
+  "retrieval_time": 3.148836,
+  "generation_time": 0.000935,
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,205 @@
+{
+  "query": "Does liothyronine cause menstrual irregularities?",
+  "query_type": "specific_medical",
+  "generated_answer": "Here\u2019s a concise factual summary based on the provided data:\n\nLIOTHYRONINE was analyzed in eight cases. The risk assessment indicates a LOW risk level (5.7% probability). These cases involved patients taking four medications, including LIOTHYRONINE, Levothyroxine, Orthoestrogen, Ethinyl Estrogen, and Trithadone.  Further details regarding the specific patient histories are detailed in the FAERS database. This analysis is based on the FAERS database. I\u2019m a RAG model trained on adverse event reports. Please consult your healthcare provider for medical advice.\n\n*This response is informed by analysis of 8 relevant medical cases from our database.*",
+  "retrieved_contexts": [
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2020 Patient was taking 5 medications: KLONOPIN; LEVOTHYROXINE; NORGESTIMATE AND ETHINYL ESTRADIOL; ORTHO CYCLEN; TRIIODOTHYRONINE. Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 503,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LIOTHYRONINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_liothyronine",
+      "supporting_drug": "LIOTHYRONINE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 39, in 35-44 age group, from US, reported in 2020 Patient was taking 4 medications: ARMOUR THYROID; LIOTHYRONINE; SYNTHROID; TECFIDERA. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1662,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LIOTHYRONINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_liothyronine",
+      "supporting_drug": "LIOTHYRONINE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 49, in 45-54 age group, from US, reported in 2020 Patient was taking 4 medications: CYTOMEL; LIOTHYRONINE; SYNTHROID; VALACYCLOVIR. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 6164,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LIOTHYRONINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_liothyronine",
+      "supporting_drug": "LIOTHYRONINE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 58, in 55+ age group, from GB, reported in 2020 Patient was taking 5 medications: ESTROGEL; LEVOTHYROXINE; LIOTHYRONINE LIOTHYRONINE UNKNOWN; OESTRODOSE ESTRADIOL INDICATION FOR USE MENOPAUSE; UTROGESTAN MICRONIZED PROGESTERONE UNKNOWN. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 6973,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LIOTHYRONINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_liothyronine",
+      "supporting_drug": "LIOTHYRONINE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 57, in 55+ age group, from US, reported in 2020 Patient was taking 5 medications: ESTRADIOL; IMVEXXY; LEVOTHYROXINE; LIOTHYRONINE; MELOXICAM. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 7442,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LIOTHYRONINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_liothyronine",
+      "supporting_drug": "LIOTHYRONINE",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 45, in 45-54 age group, from US, reported in 2022 Patient was taking 6 medications including: CYTOMEL; LIOTHYRONINE; NALTREXONE (and 3 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 9704,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LIOTHYRONINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 36, in 35-44 age group, from US, reported in 2020 Patient was taking 4 medications: LEVOTHYROXINE; LIOTHYRONINE; PARAGARD T 380A; PROGESTIN. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 10127,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LIOTHYRONINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2021 Patient was taking 8 medications including: ESTRADIOL; LIOTHYRONINE SODIUM; LUNESTA (and 5 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 14314,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "LIOTHYRONINE"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    }
+  ],
+  "ml_analysis": {
+    "risk_probability": 0.057066353670125164,
+    "risk_level": "LOW",
+    "prediction": 0,
+    "recommendation": "Low risk detected, but continue tracking menstrual patterns as part of regular health monitoring.",
+    "drug_analysis": {
+      "high_risk_drugs": [
+        "LIOTHYRONINE",
+        "LIOTHYRONINE",
+        "LIOTHYRONINE",
+        "LIOTHYRONINE",
+        "LIOTHYRONINE"
+      ],
+      "moderate_risk_drugs": [],
+      "category_counts": {
+        "NonMenstrual_Exclusive": 1,
+        "NonMenstrual_Dominant": 1,
+        "NonMenstrual_Strong": 1,
+        "NonMenstrual_Moderate": 1,
+        "NonMenstrual_Slight": 0,
+        "Neutral_Low": 0,
+        "Neutral_High": 0,
+        "Menstrual_Slight": 0,
+        "Menstrual_Strong": 0,
+        "Menstrual_Dominant": 1
+      }
+    },
+    "patient_info": {
+      "total_drugs": 1,
+      "age": null,
+      "weight": null,
+      "sex": "F"
+    },
+    "explanation": "Based on analysis of 1 medication(s), predicted low risk (5.7%) of menstrual disturbances.\n\nDrug category analysis:\n\u2022 NonMenstrual Exclusive: 1 drug(s)\n\u2022 NonMenstrual Dominant: 1 drug(s)\n\u2022 NonMenstrual Strong: 1 drug(s)\n",
+    "model_confidence": 0.9429336463298749,
+    "model_performance": {
+      "f1_score": 0.7439153439153439,
+      "roc_auc": 0.9229350585858254,
+      "accuracy": 0.8748106270553893
+    },
+    "drugs_found": true,
+    "extracted_drugs": [
+      "LIOTHYRONINE"
+    ],
+    "extracted_demographics": {
+      "sex": "F"
+    }
+  },
+  "faithfulness_score": 0.5,
+  "relevancy_score": 0.95,
+  "correctness_score": 0.2210526315789474,
+  "context_precision": 0.95,
+  "context_recall": 0.94,
+  "answer_relevancy": 0.25,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.5,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 1.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.5,
+  "response_time": 4.539899,
+  "retrieval_time": 4.539251,
+  "generation_time": 0.000613,
+  "errors": [],
+  "warnings": []
+}

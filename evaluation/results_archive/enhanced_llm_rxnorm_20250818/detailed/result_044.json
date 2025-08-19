@@ -1,0 +1,188 @@
+{
+  "query": "How does escitalopram impact periods?",
+  "query_type": "specific_medical",
+  "generated_answer": "Here\u2019s a concise factual summary based on the provided data:\n\nThe FAERS database analysis indicates that ESCITALOPRAM was investigated in seven cases. The risk assessment revealed a low probability of adverse event (11.3% likelihood). These cases involved a range of patients, including females and individuals across various age groups and geographical locations. Examples include: a female patient aged 33 in the US taking ADDERALL, ALPRAZOLAM, ESCITALOPRAM OXALATE, and 17 other medications.  A female patient aged 39 in ES taking ALEMTUZUMAB, DESLORATADINE, and ESCITALOPRAM, and a female patient aged 61 in GB taking COCODAMOL and DIAZEPAM.\n\nThis analysis is based on the FAERS database. I'm a RAG model trained on adverse event reports. Please consult your healthcare provider for medical advice.\n\n*This response is informed by analysis of 7 relevant medical cases from our database.*",
+  "retrieved_contexts": [
+    {
+      "document": "Case involving female patient, aged 33, in 25-34 age group, from US, reported in 2024 Patient was taking 20 medications including: ADDERALL; ALPRAZOLAM; ESCITALOPRAM OXALATE (and 17 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 454,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ESCITALOPRAM"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_escitalopram",
+      "supporting_drug": "ESCITALOPRAM",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 39, in 35-44 age group, from ES, reported in 2024 Patient was taking 7 medications including: ALEMTUZUMAB; DESLORATADINE; ESCITALOPRAM (and 4 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 689,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ESCITALOPRAM"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_escitalopram",
+      "supporting_drug": "ESCITALOPRAM",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 61, in 55+ age group, from GB, reported in 2022 Patient was taking 6 medications including: COCODAMOL; DIAZEPAM; ESCITALOPRAM (and 3 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1462,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ESCITALOPRAM"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_escitalopram",
+      "supporting_drug": "ESCITALOPRAM",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 61, in 55+ age group, from GB, reported in 2020 Patient was taking 6 medications including: COCODAMOL; DIAZEPAM; ESCITALOPRAM (and 3 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1468,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ESCITALOPRAM"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_escitalopram",
+      "supporting_drug": "ESCITALOPRAM",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 35, in 35-44 age group, from CA, reported in 2021 Patient was taking 4 medications: ESCITALOPRAM; IBRANCE; INFLIXIMAB; PREDNISONE. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1471,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ESCITALOPRAM"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_escitalopram",
+      "supporting_drug": "ESCITALOPRAM",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from GB, reported in 2022 Patient was taking 6 medications including: COCODAMOL; DIAZEPAM; ESCITALOPRAM OXALATE (and 3 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1473,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ESCITALOPRAM"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 70, in 55+ age group, from US, reported in 2022 Patient was taking 9 medications including: AMLODIPINE BESYLATE; CLONAZEPAM; ESCITALOPRAM OXALATE (and 6 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1505,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "ESCITALOPRAM"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    }
+  ],
+  "ml_analysis": {
+    "risk_probability": 0.11252738715632477,
+    "risk_level": "LOW",
+    "prediction": 0,
+    "recommendation": "Low risk detected, but continue tracking menstrual patterns as part of regular health monitoring.",
+    "drug_analysis": {
+      "high_risk_drugs": [
+        "ESCITALOPRAM",
+        "ESCITALOPRAM",
+        "ESCITALOPRAM",
+        "ESCITALOPRAM"
+      ],
+      "moderate_risk_drugs": [],
+      "category_counts": {
+        "NonMenstrual_Exclusive": 1,
+        "NonMenstrual_Dominant": 0,
+        "NonMenstrual_Strong": 1,
+        "NonMenstrual_Moderate": 1,
+        "NonMenstrual_Slight": 0,
+        "Neutral_Low": 0,
+        "Neutral_High": 0,
+        "Menstrual_Slight": 0,
+        "Menstrual_Strong": 0,
+        "Menstrual_Dominant": 1
+      }
+    },
+    "patient_info": {
+      "total_drugs": 1,
+      "age": null,
+      "weight": null,
+      "sex": "F"
+    },
+    "explanation": "Based on analysis of 1 medication(s), predicted low risk (11.3%) of menstrual disturbances.\n\nDrug category analysis:\n\u2022 NonMenstrual Exclusive: 1 drug(s)\n\u2022 NonMenstrual Strong: 1 drug(s)\n\u2022 NonMenstrual Moderate: 1 drug(s)\n",
+    "model_confidence": 0.8874726128436752,
+    "model_performance": {
+      "f1_score": 0.7439153439153439,
+      "roc_auc": 0.9229350585858254,
+      "accuracy": 0.8748106270553893
+    },
+    "drugs_found": true,
+    "extracted_drugs": [
+      "ESCITALOPRAM"
+    ],
+    "extracted_demographics": {
+      "sex": "F"
+    }
+  },
+  "faithfulness_score": 0.6103286384976525,
+  "relevancy_score": 0.9500000000000001,
+  "correctness_score": 0.0660377358490566,
+  "context_precision": 0.9500000000000001,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.2,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.5,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 1.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.5,
+  "response_time": 5.196161,
+  "retrieval_time": 5.195744,
+  "generation_time": 0.000384,
+  "errors": [],
+  "warnings": []
+}

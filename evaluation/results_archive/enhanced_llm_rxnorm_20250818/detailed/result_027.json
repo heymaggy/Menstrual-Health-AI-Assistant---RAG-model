@@ -1,0 +1,40 @@
+{
+  "query": "How is dysmenorrhea diagnosed?",
+  "query_type": "general_knowledge",
+  "generated_answer": "Okay, here\u2019s a concise explanation of how dysmenorrhea is diagnosed:\n\nDysmenorrhea, which is pain during menstruation, is diagnosed primarily through a **physical exam and sometimes imaging tests.** Doctors look for signs of pain during the menstrual cycle.  \n\nHere\u2019s a breakdown:\n\n* **Physical Exam:** They\u2019ll check for tenderness in the pelvic area, which can be a sign of inflammation or irritation.\n* **Ultrasound:** This is often used to visualize the uterus and fallopian tubes. It can show areas of inflammation or blockage that contribute to pain.\n* **Blood Tests:**  Sometimes, blood tests are done to check for inflammation or hormone imbalances that might be contributing to the pain.\n* **Pelvic Exam:** A doctor might perform a pelvic exam to assess the uterine lining and look for abnormalities.\n\n**Please consult a healthcare provider for personalized medical advice.** \n\n---\n\n**Disclaimer:** *I am an AI Chatbot and not a medical professional. This information is for general knowledge and informational purposes only, and does not constitute medical advice. It is essential to consult with a qualified healthcare professional for any health concerns or before making any decisions related to your health or treatment.*",
+  "retrieved_contexts": [],
+  "ml_analysis": {
+    "risk_probability": 0.0,
+    "risk_level": "UNKNOWN",
+    "prediction": 0,
+    "recommendation": "No medications detected in query. Please specify medications for risk assessment.",
+    "drug_analysis": {
+      "high_risk_drugs": [],
+      "moderate_risk_drugs": [],
+      "category_counts": {}
+    },
+    "patient_info": {
+      "total_drugs": 0
+    },
+    "explanation": "Unable to assess risk - no medications identified in your question.",
+    "model_confidence": 0.0,
+    "drugs_found": false
+  },
+  "faithfulness_score": 0.0,
+  "relevancy_score": 0.0,
+  "correctness_score": 0.3170909090909091,
+  "context_precision": 0.0,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.94,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 0.0,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 0.2,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.0,
+  "response_time": 2.249552,
+  "retrieval_time": 2.248805,
+  "generation_time": 0.000712,
+  "errors": [],
+  "warnings": []
+}

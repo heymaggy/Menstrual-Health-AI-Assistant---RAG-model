@@ -1,0 +1,249 @@
+{
+  "query": "I am 35 years old and taking insulin, will this affect my period?",
+  "query_type": "specific_medical",
+  "generated_answer": "Here\u2019s a concise factual summary based on the provided data:\n\n**Analysis of Medications:** The analysis focused on medications including INSULIN.\n\n**Risk Assessment:** The risk level for this medication category is LOW (8.6% probability).\n\n**Relevant Cases:**  Ten cases have been identified, including:\n\n*   Case 1: Female patient, aged 17, from the US, taking 7 medications including GABAPENTIN, INSULIN REGULAR, LISINOPRIL, and 4 others.\n*   Case 2: Female patient, aged 83, from the US, taking 7 medications including GLIPIZIDE, INSULIN, and LEVOTHYROXINE, and 4 others.\n*   Case 3: Female patient, aged 47, from the US, taking 2 medications: INSULIN and XARELTO.  Patient reported menstrual disturbance.\n\nThis analysis is based on the FAERS database. I'm a RAG model trained on adverse event reports. Please consult your healthcare provider for medical advice.\n\n*This response is informed by analysis of 10 relevant medical cases from our database.*",
+  "retrieved_contexts": [
+    {
+      "document": "Case involving female patient, aged 17, in <18 age group, from US, reported in 2021 Patient was taking 7 medications including: GABAPENTIN; INSULIN REGULAR; LISINOPRIL (and 4 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 286,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "INSULIN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_insulin",
+      "supporting_drug": "INSULIN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 83, in 55+ age group, from US, reported in 2020 Patient was taking 7 medications including: GLIPIZIDE; INSULIN; LEVOTHYROXINE (and 4 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 300,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "INSULIN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_insulin",
+      "supporting_drug": "INSULIN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 47, in 45-54 age group, from US, reported in 2020 Patient was taking 2 medications: INSULIN; XARELTO. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 349,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "INSULIN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_insulin",
+      "supporting_drug": "INSULIN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 27, in 25-34 age group, from GB, reported in 2020 Patient was taking 2 medications: INSULIN; METFORMIN. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1360,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "INSULIN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_insulin",
+      "supporting_drug": "INSULIN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, of unknown age, from US, reported in 2020 Patient was taking 3 medications: INSULIN; KORLYM; LASIX. Patient DID experience menstrual disturbance. Risk level: HIGH RISK. Special notes: Age data missing.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 1670,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "INSULIN"
+      ],
+      "matched_demographics": [],
+      "keyword_score": 10,
+      "final_score": 10.95,
+      "priority": "high",
+      "evidence_type": "drug_specific_insulin",
+      "supporting_drug": "INSULIN",
+      "relevance_score": 1.15
+    },
+    {
+      "document": "Case involving female patient, aged 34, in 25-34 age group, from US, reported in 2021 Patient was taking 2 medications: INSULIN; TEPEZZA. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 12193,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "INSULIN"
+      ],
+      "matched_demographics": [
+        "age_35"
+      ],
+      "keyword_score": 15,
+      "final_score": 15.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 39, in 35-44 age group, from DE, reported in 2021 Patient was taking 5 medications: BROMOCRIPTINE; HEPARIN; INSULIN; LEVOSIMENDAN; LEVOTHYROXINE. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 13991,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "INSULIN"
+      ],
+      "matched_demographics": [
+        "age_35"
+      ],
+      "keyword_score": 15,
+      "final_score": 15.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 39, in 35-44 age group, from US, reported in 2021 Patient was taking 2 medications: INSULIN NOS; NEXPLANON. Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 14405,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "INSULIN"
+      ],
+      "matched_demographics": [
+        "age_35"
+      ],
+      "keyword_score": 15,
+      "final_score": 15.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 35, in 35-44 age group, from IR, reported in 2021 Patient was taking 6 medications including: CLOXACILLIN; HYDROCORTISONE; INSULIN NOS (and 3 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 14972,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "INSULIN"
+      ],
+      "matched_demographics": [
+        "age_35"
+      ],
+      "keyword_score": 15,
+      "final_score": 15.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    },
+    {
+      "document": "Case involving female patient, aged 31, in 25-34 age group, from US, reported in 2021 Patient was taking 7 medications including: ALPRAZOLAM; INSULIN NOS; LEVOTHYROXINE (and 4 others). Patient DID experience menstrual disturbance. Risk level: HIGH RISK.",
+      "similarity": 0.95,
+      "distance": 1.0,
+      "index": 15485,
+      "match_type": "keyword",
+      "matched_drugs": [
+        "INSULIN"
+      ],
+      "matched_demographics": [
+        "age_35"
+      ],
+      "keyword_score": 15,
+      "final_score": 15.95,
+      "priority": "high",
+      "evidence_type": "general_menstrual",
+      "relevance_score": 0.95
+    }
+  ],
+  "ml_analysis": {
+    "risk_probability": 0.08570780174610937,
+    "risk_level": "LOW",
+    "prediction": 0,
+    "recommendation": "Low risk detected, but continue tracking menstrual patterns as part of regular health monitoring.",
+    "drug_analysis": {
+      "high_risk_drugs": [
+        "INSULIN",
+        "INSULIN",
+        "INSULIN",
+        "INSULIN"
+      ],
+      "moderate_risk_drugs": [
+        "INSULIN"
+      ],
+      "category_counts": {
+        "NonMenstrual_Exclusive": 1,
+        "NonMenstrual_Dominant": 1,
+        "NonMenstrual_Strong": 1,
+        "NonMenstrual_Moderate": 0,
+        "NonMenstrual_Slight": 0,
+        "Neutral_Low": 1,
+        "Neutral_High": 0,
+        "Menstrual_Slight": 0,
+        "Menstrual_Strong": 0,
+        "Menstrual_Dominant": 1
+      }
+    },
+    "patient_info": {
+      "total_drugs": 1,
+      "age": 35,
+      "weight": null,
+      "sex": "F"
+    },
+    "explanation": "Based on analysis of 1 medication(s), predicted low risk (8.6%) of menstrual disturbances.\n\nDrug category analysis:\n\u2022 NonMenstrual Exclusive: 1 drug(s)\n\u2022 NonMenstrual Dominant: 1 drug(s)\n\u2022 NonMenstrual Strong: 1 drug(s)\n",
+    "model_confidence": 0.9142921982538906,
+    "model_performance": {
+      "f1_score": 0.7439153439153439,
+      "roc_auc": 0.9229350585858254,
+      "accuracy": 0.8748106270553893
+    },
+    "drugs_found": true,
+    "extracted_drugs": [
+      "INSULIN"
+    ],
+    "extracted_demographics": {
+      "age": 35,
+      "sex": "F"
+    }
+  },
+  "faithfulness_score": 1.0,
+  "relevancy_score": 0.9499999999999998,
+  "correctness_score": 0.10377358490566038,
+  "context_precision": 0.9499999999999998,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.3076923076923077,
+  "drug_extraction_accuracy": 1.0,
+  "risk_assessment_validity": 1.0,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 1.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.65,
+  "response_time": 5.869702,
+  "retrieval_time": 5.868223,
+  "generation_time": 0.00144,
+  "errors": [],
+  "warnings": []
+}

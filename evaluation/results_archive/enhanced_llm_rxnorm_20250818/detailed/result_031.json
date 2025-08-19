@@ -1,0 +1,40 @@
+{
+  "query": "Is irregular bleeding a side effect of aspirin?",
+  "query_type": "general_knowledge",
+  "generated_answer": "Okay, here\u2019s a concise explanation about aspirin and menstrual bleeding:\n\n**Yes, aspirin can sometimes cause irregular or heavier bleeding in some women.** This is because aspirin can affect the lining of the uterus (endometrium), which can lead to spotting or bleeding, especially in the first few months after starting the medication. \n\n**However, it\u2019s important to note that this isn\u2019t always the case.** Many women don\u2019t experience any bleeding at all when taking aspirin. \n\n**It\u2019s crucial to discuss any concerns about bleeding with your doctor or healthcare provider.** They can assess your individual situation and determine if aspirin is a contributing factor. \n\n**Please consult a healthcare provider for personalized medical advice.** \n\n---\n\n**Disclaimer:** *I am an AI Chatbot and not a medical professional. This information is for general knowledge and informational purposes only, and does not constitute medical advice. It is essential to consult with a qualified healthcare professional for any health concerns or before making any decisions related to your health or treatment.* \n\nWould you like me to elaborate on any specific aspect of this, like potential causes or ways to manage bleeding?",
+  "retrieved_contexts": [],
+  "ml_analysis": {
+    "risk_probability": 0.0,
+    "risk_level": "UNKNOWN",
+    "prediction": 0,
+    "recommendation": "No medications detected in query. Please specify medications for risk assessment.",
+    "drug_analysis": {
+      "high_risk_drugs": [],
+      "moderate_risk_drugs": [],
+      "category_counts": {}
+    },
+    "patient_info": {
+      "total_drugs": 0
+    },
+    "explanation": "Unable to assess risk - no medications identified in your question.",
+    "model_confidence": 0.0,
+    "drugs_found": false
+  },
+  "faithfulness_score": 0.0,
+  "relevancy_score": 0.0,
+  "correctness_score": 0.8500000000000001,
+  "context_precision": 0.0,
+  "context_recall": 0.0,
+  "answer_relevancy": 0.6900000000000001,
+  "drug_extraction_accuracy": 0.0,
+  "risk_assessment_validity": 0.0,
+  "medical_terminology_score": 1.0,
+  "case_retrieval_precision": 0.0,
+  "temporal_consistency": 0.0,
+  "demographic_matching": 0.0,
+  "response_time": 2.248119,
+  "retrieval_time": 2.247401,
+  "generation_time": 0.000667,
+  "errors": [],
+  "warnings": []
+}
