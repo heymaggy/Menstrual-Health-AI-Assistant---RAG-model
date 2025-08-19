@@ -1,11 +1,5 @@
-# Menstrual Health RAG System
-
-An intelligent Retrieval-Augmented Generation system that combines medical knowledge with machine learning to provide evidence-based information about menstrual health, drug interactions, and risk assessments using FAERS database integration.
-
 ## 📥 Download & Setup
-
 Due to large file sizes (2.85GB including FAERS database, ML models, and vector embeddings), the complete project is hosted on Google Drive.
-
 ### Option 1: Download Complete ZIP File (Recommended)
 1. **Download the project**: [📦 Download Complete Project ZIP from Google Drive](https://drive.google.com/drive/folders/1GEnOv1ywHuXitw4tLOTt7MW1DTvD78ZR?usp=sharing)
 2. **Extract**: Unzip the downloaded file to your desired location
